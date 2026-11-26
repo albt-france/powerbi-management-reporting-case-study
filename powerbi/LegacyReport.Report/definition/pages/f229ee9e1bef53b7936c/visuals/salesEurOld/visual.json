@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "salesEurOld",
+  "position": {
+    "x": 860,
+    "y": 60,
+    "z": 1011,
+    "height": 110,
+    "width": 400,
+    "tabOrder": 1460
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Sales"
+                    }
+                  },
+                  "Property": "Sales EUR (old)"
+                }
+              },
+              "queryRef": "Sales.Sales EUR (old)",
+              "nativeQueryRef": "Sales EUR (old)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sales EUR'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

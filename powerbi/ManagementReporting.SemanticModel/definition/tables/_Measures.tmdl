@@ -1,0 +1,201 @@
+table _Measures
+	lineageTag: f588916a-3d09-58eb-8f9a-fb1e0e247ac7
+
+	/// Net sales in USD (Quantity x NetPrice; NetPrice is in USD in Contoso). Duplicates removed upstream.
+	measure 'Sales USD' = SUM ( Sales[SalesUSD] )
+		formatString: $#,0
+		displayFolder: 1 Sales
+		lineageTag: 1cd0fff5-a2ed-50ba-afe0-40bdfa379e7d
+
+	/// Product cost in USD (Quantity x UnitCost).
+	measure 'Cost USD' = SUM ( Sales[CostUSD] )
+		formatString: $#,0
+		displayFolder: 1 Sales
+		lineageTag: f3e625ab-300d-5f46-a7d1-d2ad7d115be5
+
+	/// SIMULATED freight and duty cost (rate by store country and year).
+	measure 'Freight & Duty USD' = SUM ( Sales[FreightDutyUSD] )
+		formatString: $#,0
+		displayFolder: 1 Sales
+		lineageTag: 4ead3c14-eb3b-5fef-b2e6-ffb60e6e2d72
+
+	/// Product gross margin = net sales - product cost.
+	measure 'Gross Margin USD' = [Sales USD] - [Cost USD]
+		formatString: $#,0
+		displayFolder: 2 Margin
+		lineageTag: 8ccb7286-1529-58c6-85e0-a0022b411a9b
+
+	/// Product gross margin as a share of net sales.
+	measure 'Gross Margin %' = DIVIDE ( [Gross Margin USD], [Sales USD] )
+		formatString: 0.0%
+		displayFolder: 2 Margin
+		lineageTag: e8868d49-5d7b-5aaf-8911-831d90c7a239
+
+	/// Management gross margin: after SIMULATED freight and duty. Read it by country AND in total (mix effect).
+	measure 'Mgmt Gross Margin %' = DIVIDE ( [Sales USD] - [Cost USD] - [Freight & Duty USD], [Sales USD] )
+		formatString: 0.00%
+		displayFolder: 2 Margin
+		lineageTag: 6df23cc7-ed8b-5aad-b691-3b3a34725b5a
+
+	/// Management gross margin %, same days of the prior year.
+	measure 'Mgmt Gross Margin % PY' = CALCULATE ( [Mgmt Gross Margin %], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[DateWithSales] = TRUE ) )
+		formatString: 0.00%
+		displayFolder: 2 Margin
+		lineageTag: 3ea622af-062b-5925-a527-1b951c8e9932
+
+	/// Number of distinct orders.
+	measure Orders = DISTINCTCOUNT ( Sales[OrderKey] )
+		formatString: #,0
+		displayFolder: 1 Sales
+		lineageTag: b2257814-2ad2-5c19-a035-5ce0890d0fe5
+
+	/// Net sales per order.
+	measure 'Average Order Value' = DIVIDE ( [Sales USD], [Orders] )
+		formatString: $#,0
+		displayFolder: 1 Sales
+		lineageTag: 679ea1ea-d9e7-5020-8549-55404f381f78
+
+	/// Net sales on the same days one year earlier, limited to dates that have sales (no partial-month bias).
+	measure 'Sales PY' = CALCULATE ( [Sales USD], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[DateWithSales] = TRUE ) )
+		formatString: $#,0
+		displayFolder: 3 Time
+		lineageTag: 3c17358c-7f52-5f0c-ba80-f4fac43871b9
+
+	/// Year-on-year growth, same days.
+	measure 'Sales YoY %' = DIVIDE ( [Sales USD] - [Sales PY], [Sales PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3 Time
+		lineageTag: 2d15292c-b3ab-578f-9e98-f9a020d0a3b4
+
+	/// Year to date net sales.
+	measure 'Sales YTD' = CALCULATE ( [Sales USD], DATESYTD ( 'Date'[Date] ) )
+		formatString: $#,0
+		displayFolder: 3 Time
+		lineageTag: 121b44e9-1acf-5379-8e03-9994cf026a15
+
+	/// Prior-year YTD, same days.
+	measure 'Sales PY YTD' = CALCULATE ( [Sales YTD], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[DateWithSales] = TRUE ) )
+		formatString: $#,0
+		displayFolder: 3 Time
+		lineageTag: a9f6cccb-539e-54d3-bbee-483621ecf68f
+
+	/// Sales of stores open on 2024-01-01 and still open on 2025-12-31 (online excluded).
+	measure 'Comparable Sales' = CALCULATE ( [Sales USD], Store[IsComparable] = TRUE )
+		formatString: $#,0
+		displayFolder: 4 Stores
+		lineageTag: 4a92aa59-ebad-5f3e-8da2-72e106411465
+
+	/// Comparable sales, same days of the prior year.
+	measure 'Comparable Sales PY' = CALCULATE ( [Comparable Sales], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[DateWithSales] = TRUE ) )
+		formatString: $#,0
+		displayFolder: 4 Stores
+		lineageTag: c9b304c5-6792-59c4-a8ad-686b3572a4d1
+
+	/// Like-for-like growth on the comparable scope.
+	measure 'LFL Growth %' = DIVIDE ( [Comparable Sales] - [Comparable Sales PY], [Comparable Sales PY] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 4 Stores
+		lineageTag: 88ec80ca-9cd0-5949-add7-b8b159b4758c
+
+	/// Number of stores in the comparable scope.
+	measure 'Comparable Stores' = CALCULATE ( COUNTROWS ( Store ), Store[IsComparable] = TRUE )
+		formatString: #,0
+		displayFolder: 4 Stores
+		lineageTag: 40fd7179-4287-54f5-8c77-64417f6a313d
+
+	/// Replaces v1 'Sales per Store' (which divided by closed stores too).
+	measure 'Sales per Comparable Store' = DIVIDE ( [Comparable Sales], [Comparable Stores] )
+		formatString: $#,0
+		displayFolder: 4 Stores
+		lineageTag: ec3d50d5-1099-55b0-ba33-b43aa7af4429
+
+	/// Alert only for comparable stores; a closed store is explained by its close date, not alerted.
+	measure 'Store Alert' = IF ( SELECTEDVALUE ( Store[IsComparable] ) = TRUE && [Sales YoY %] < -0.5, "Check" )
+		displayFolder: 4 Stores
+		lineageTag: 047e7c4c-18c2-556d-ad2c-c09292d807b5
+
+	/// Monday-Friday minus national public holidays (2025, date.nager.at).
+	measure 'Working Days' = CALCULATE ( SUM ( WorkingDays[WorkingDays] ), TREATAS ( VALUES ( Store[Country] ), WorkingDays[Country] ), TREATAS ( VALUES ( 'Date'[MonthStart] ), WorkingDays[MonthStart] ) )
+		formatString: #,0
+		displayFolder: 4 Stores
+		lineageTag: 35604961-cde8-5e2e-a2d6-e9423add108d
+
+	/// Store sales per working day, by country only (2025).
+	measure 'Sales per Working Day' = IF ( HASONEVALUE ( Store[Country] ), DIVIDE ( CALCULATE ( [Sales USD], Store[IsOnline] = FALSE ), [Working Days] ) )
+		formatString: $#,0
+		displayFolder: 4 Stores
+		lineageTag: 6be315bb-a81b-5c09-b967-441cc624135c
+
+	/// Budget frozen on 2024-12-15 (SIMULATED). The reference for performance.
+	measure 'Budget B0 USD' = CALCULATE ( SUM ( Budget[BudgetUSD] ), Budget[Version] = "B0", TREATAS ( VALUES ( Store[Country] ), Budget[Country] ), TREATAS ( VALUES ( Product[Category] ), Budget[Category] ), TREATAS ( VALUES ( 'Date'[MonthStart] ), Budget[MonthStart] ) )
+		formatString: $#,0
+		displayFolder: 5 Budget
+		lineageTag: 2f2c8197-0004-5768-968f-cfef0d9aded3
+
+	/// Re-forecast of 2025-07-15 (SIMULATED), built from H1 actuals: shown apart, never as the target.
+	measure 'Budget RF1 USD' = CALCULATE ( SUM ( Budget[BudgetUSD] ), Budget[Version] = "RF1", TREATAS ( VALUES ( Store[Country] ), Budget[Country] ), TREATAS ( VALUES ( Product[Category] ), Budget[Category] ), TREATAS ( VALUES ( 'Date'[MonthStart] ), Budget[MonthStart] ) )
+		formatString: $#,0
+		displayFolder: 5 Budget
+		lineageTag: 85d26a39-ef4a-59d1-aa03-5c113130051f
+
+	/// Actual vs frozen budget.
+	measure 'Var vs B0 %' = DIVIDE ( [Sales USD] - [Budget B0 USD], [Budget B0 USD] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5 Budget
+		lineageTag: 368f84df-e191-5820-b6ef-7716305043f5
+
+	/// Actual vs re-forecast (information only).
+	measure 'Var vs RF1 %' = DIVIDE ( [Sales USD] - [Budget RF1 USD], [Budget RF1 USD] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5 Budget
+		lineageTag: e0ba36de-73a2-5ddd-b05a-bbc3e84f2f87
+
+	/// USD converted at the ECB monthly average reference rate (USD per EUR). Rule approved by the requester.
+	measure 'Sales EUR (ECB)' = SUMX ( VALUES ( 'Date'[MonthStart] ), DIVIDE ( [Sales USD], LOOKUPVALUE ( FxEcb[PerEUR], FxEcb[MonthStart], 'Date'[MonthStart], FxEcb[Currency], "USD" ) ) )
+		formatString: €#,0
+		displayFolder: 6 FX
+		lineageTag: 6a3f95d8-ddac-5b2a-9a95-fb6c61fbf8d4
+
+	/// Former v1 rule: synthetic daily Contoso rate. Kept only to measure the impact of the change.
+	measure 'Sales EUR (Contoso rates)' = SUMX ( VALUES ( 'Date'[Date] ), [Sales USD] * LOOKUPVALUE ( FxContoso[UsdToEur], FxContoso[Date], 'Date'[Date] ) )
+		formatString: €#,0
+		displayFolder: 6 FX
+		lineageTag: dd1181d1-f682-5d53-bbc4-bd5e3579c06f
+
+	/// Impact of the ECB rule vs the former rule.
+	measure 'FX Rule Impact %' = DIVIDE ( [Sales EUR (ECB)] - [Sales EUR (Contoso rates)], [Sales EUR (Contoso rates)] )
+		formatString: +0.00%;-0.00%;0.00%
+		displayFolder: 6 FX
+		lineageTag: 79f0bce9-57ca-5d4d-8d80-858573891de9
+
+	/// Eurostat retail sales volume, ICT equipment (NACE G47.4), 2021 = 100, seasonally and calendar adjusted. PUBLIC DATA.
+	measure 'Eurostat Index' = AVERAGE ( Benchmark[Index2021] )
+		formatString: 0.0
+		displayFolder: 7 Benchmark
+		lineageTag: 78fcc042-48ec-59ab-bea4-3135ee83b80f
+
+	/// Automated SQL tests passed (data/output/tests.csv).
+	measure 'Checks Passed' = CALCULATE ( COUNTROWS ( Checks ), Checks[passed] = TRUE )
+		formatString: #,0
+		displayFolder: 8 Quality
+		lineageTag: 5b28445b-a0fc-59e7-b315-91f98901d4d5
+
+	/// Automated SQL tests run.
+	measure 'Checks Total' = COUNTROWS ( Checks )
+		formatString: #,0
+		displayFolder: 8 Quality
+		lineageTag: 1be27c05-9376-5679-a90a-7b9ba17d741b
+
+	column _
+		dataType: string
+		isHidden
+		summarizeBy: none
+		lineageTag: 3a7e8be3-b102-5d25-bad6-30c510bd9654
+		sourceColumn: _
+
+
+	partition _Measures = m
+		mode: import
+		source =
+				#table(type table [_ = text], {})
+

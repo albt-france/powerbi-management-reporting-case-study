@@ -1,0 +1,65 @@
+table Product
+	lineageTag: 47f96e04-d499-5a68-949a-2190825b3947
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 63394532-60fd-597b-bf94-ed1f0fef5641
+		sourceColumn: ProductKey
+
+	column ProductName
+		dataType: string
+		summarizeBy: none
+		lineageTag: 46766a6f-299a-5e18-a5e7-7ccf84f08471
+		sourceColumn: ProductName
+
+	column Brand
+		dataType: string
+		summarizeBy: none
+		lineageTag: b64813e2-ce07-5905-ae34-004f108ca216
+		sourceColumn: Brand
+
+	column Manufacturer
+		dataType: string
+		summarizeBy: none
+		lineageTag: 299185f9-a2f1-5c6f-9cfd-f6ba3e7aead5
+		sourceColumn: Manufacturer
+
+	column Category
+		dataType: string
+		summarizeBy: none
+		lineageTag: 36a90765-ef16-5bd1-8ede-3f29aab8f7e6
+		sourceColumn: Category
+
+	column Subcategory
+		dataType: string
+		summarizeBy: none
+		lineageTag: bae05cd2-8a56-58f2-8be8-9b849ff40a51
+		sourceColumn: Subcategory
+
+	column Cost
+		dataType: double
+		formatString: $#,0.00
+		summarizeBy: none
+		lineageTag: 8fc0882b-a2ea-5f72-886f-b41b7f46d14b
+		sourceColumn: Cost
+
+	column Price
+		dataType: double
+		formatString: $#,0.00
+		summarizeBy: none
+		lineageTag: 90aabb4d-359e-55e4-bf5c-8b32378ddf7f
+		sourceColumn: Price
+
+
+	partition Product = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\Product.parquet")),
+					Kept = Table.SelectColumns(Source, {"ProductKey", "ProductName", "Brand", "Manufacturer", "Category", "Subcategory", "Cost", "Price"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"ProductKey", Int64.Type}, {"ProductName", type text}, {"Brand", type text}, {"Manufacturer", type text}, {"Category", type text}, {"Subcategory", type text}, {"Cost", type number}, {"Price", type number}})
+				in
+					Typed
+

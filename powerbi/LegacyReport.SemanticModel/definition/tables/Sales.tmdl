@@ -1,0 +1,105 @@
+table Sales
+	lineageTag: d676533d-6316-5b32-bdc0-be23e09d3e2b
+
+	measure 'YoY %' = VAR cur = SUM ( Sales[SalesUSD] ) VAR py = CALCULATE ( SUM ( Sales[SalesUSD] ), PARALLELPERIOD ( Calendar[Date], -12, MONTH ) ) RETURN DIVIDE ( cur - py, py )
+		formatString: 0.0%
+		lineageTag: fb97dfa0-735d-5415-a368-36df612ee4e6
+
+	measure 'Sales per Store' = DIVIDE ( SUM ( Sales[SalesUSD] ), CALCULATE ( COUNTROWS ( Store ), Store[IsOnline] = FALSE ) )
+		formatString: #,0.00
+		lineageTag: 1c4f4915-03f0-5a75-bcb0-0cd17a2bdbe3
+
+	measure 'Budget Var %' = DIVIDE ( SUM ( Sales[SalesUSD] ) - CALCULATE ( SUM ( Budget[BudgetUSD] ), Budget[Version] = "RF1" ), CALCULATE ( SUM ( Budget[BudgetUSD] ), Budget[Version] = "RF1" ) )
+		formatString: 0%
+		lineageTag: 8d3a0383-e2be-5ed2-afc1-ce73b2c1adec
+
+	measure 'Sales EUR' = SUMX ( Sales, Sales[SalesUSD] * LOOKUPVALUE ( FxContoso[UsdToEur], FxContoso[Date], Sales[OrderDate] ) )
+		formatString: #,0
+		lineageTag: 9d7dacb3-9d66-5d72-a2d6-c0b9b76e0fff
+
+	measure 'Sales EUR (old)' = SUM ( Sales[SalesUSD] ) * 0.915
+		formatString: 0.00
+		lineageTag: ce9c78ef-de0f-5a8c-958d-ac746b70adc9
+
+	measure 'Store Alert' = IF ( DIVIDE ( CALCULATE ( SUM ( Sales[SalesUSD] ), Calendar[Date] >= DATE ( 2025, 10, 1 ) ), CALCULATE ( SUM ( Sales[SalesUSD] ), Calendar[Date] >= DATE ( 2024, 10, 1 ), Calendar[Date] <= DATE ( 2024, 12, 31 ) ) ) < 0.5, "ALERT" )
+		lineageTag: f8f47c00-3f05-5c9a-942b-b25732513ea2
+
+	column OrderKey
+		dataType: int64
+		summarizeBy: none
+		lineageTag: 22fc337d-058c-5343-a78c-57d94a4c1277
+		sourceColumn: OrderKey
+
+	column LineNumber
+		dataType: int64
+		summarizeBy: none
+		lineageTag: 89cffcae-c9f6-5da9-a29d-388dbaaa3d35
+		sourceColumn: LineNumber
+
+	column OrderDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: dc6cd2ef-1c3a-5a61-86a2-b9f2c21eae64
+		sourceColumn: OrderDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CustomerKey
+		dataType: int64
+		summarizeBy: none
+		lineageTag: dc91fd48-adb5-53ed-bb9d-25fa99dfac39
+		sourceColumn: CustomerKey
+
+	column StoreKey
+		dataType: int64
+		summarizeBy: none
+		lineageTag: 111049bf-f1f7-5935-80f7-9a675478f1be
+		sourceColumn: StoreKey
+
+	column ProductKey
+		dataType: int64
+		summarizeBy: none
+		lineageTag: fd9fa3f8-ac05-53a4-ac24-9f4c68def93e
+		sourceColumn: ProductKey
+
+	column Quantity
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		lineageTag: dd46ed4b-c11d-5a17-ad95-2c308523edb4
+		sourceColumn: Quantity
+
+	column CurrencyCode
+		dataType: string
+		summarizeBy: none
+		lineageTag: a0ce0cb7-f6c4-55b2-8d81-bc7e65994b55
+		sourceColumn: CurrencyCode
+
+	column SalesUSD
+		dataType: double
+		formatString: $#,0
+		summarizeBy: none
+		lineageTag: 85aa5bf6-2d91-5925-88dd-74d57aa70bc0
+		sourceColumn: SalesUSD
+
+	column CostUSD
+		dataType: double
+		formatString: $#,0
+		summarizeBy: none
+		lineageTag: 4a2ed5ce-0feb-5221-be2d-b7f9b158804d
+		sourceColumn: CostUSD
+
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\Sales.parquet")),
+					Reload = Parquet.Document(File.Contents(DataFolder & "model\SalesReload.parquet")),
+					Combined = Table.Combine({Source, Reload}),
+					Kept = Table.SelectColumns(Combined, {"OrderKey", "LineNumber", "OrderDate", "CustomerKey", "StoreKey", "ProductKey", "Quantity", "CurrencyCode", "SalesUSD", "CostUSD"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"OrderKey", Int64.Type}, {"LineNumber", Int64.Type}, {"OrderDate", type date}, {"CustomerKey", Int64.Type}, {"StoreKey", Int64.Type}, {"ProductKey", Int64.Type}, {"Quantity", Int64.Type}, {"CurrencyCode", type text}, {"SalesUSD", type number}, {"CostUSD", type number}})
+				in
+					Typed
+

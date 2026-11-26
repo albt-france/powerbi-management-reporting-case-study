@@ -1,0 +1,92 @@
+table Sales
+	lineageTag: 0f45d0e2-1ff8-54cc-9cfa-8d2fd76f3895
+
+	column OrderKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: d1628ad5-d3d3-5259-8b08-283dfd506ad4
+		sourceColumn: OrderKey
+
+	column LineNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 9a99cbae-fc5f-5ef0-aa77-8b446be8207f
+		sourceColumn: LineNumber
+
+	column OrderDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: bd1e338c-6fdf-5b97-bcf2-51a69a8bffff
+		sourceColumn: OrderDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CustomerKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: b999caf9-f197-5012-b3fa-c0d66d63cefe
+		sourceColumn: CustomerKey
+
+	column StoreKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 14ee120c-d07e-5254-866c-36a7275ab160
+		sourceColumn: StoreKey
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: b625392c-d86e-554a-8e15-b88927b73b9f
+		sourceColumn: ProductKey
+
+	column Quantity
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		lineageTag: 6761f9ce-4074-5c7f-bf8c-c88068e871ca
+		sourceColumn: Quantity
+
+	column CurrencyCode
+		dataType: string
+		summarizeBy: none
+		lineageTag: de955982-a021-537c-85f9-a5dc3cf85107
+		sourceColumn: CurrencyCode
+
+	column SalesUSD
+		dataType: double
+		formatString: $#,0
+		summarizeBy: none
+		lineageTag: 99a2dac1-f3a7-5709-aa34-286c13194c16
+		sourceColumn: SalesUSD
+
+	column CostUSD
+		dataType: double
+		formatString: $#,0
+		summarizeBy: none
+		lineageTag: 45875a2c-295f-52ec-87d1-b6fee4c20f9a
+		sourceColumn: CostUSD
+
+	column FreightDutyUSD
+		dataType: double
+		formatString: $#,0
+		summarizeBy: none
+		lineageTag: a2f6bf7f-2e01-5999-87ec-93594b1b0e87
+		sourceColumn: FreightDutyUSD
+
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\Sales.parquet")),
+					Kept = Table.SelectColumns(Source, {"OrderKey", "LineNumber", "OrderDate", "CustomerKey", "StoreKey", "ProductKey", "Quantity", "CurrencyCode", "SalesUSD", "CostUSD", "FreightDutyUSD"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"OrderKey", Int64.Type}, {"LineNumber", Int64.Type}, {"OrderDate", type date}, {"CustomerKey", Int64.Type}, {"StoreKey", Int64.Type}, {"ProductKey", Int64.Type}, {"Quantity", Int64.Type}, {"CurrencyCode", type text}, {"SalesUSD", type number}, {"CostUSD", type number}, {"FreightDutyUSD", type number}})
+				in
+					Typed
+

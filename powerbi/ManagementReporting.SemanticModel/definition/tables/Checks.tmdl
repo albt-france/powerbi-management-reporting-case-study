@@ -1,0 +1,32 @@
+table Checks
+	lineageTag: f4f93705-c1f4-5423-afd4-f344d61dd3ad
+
+	column test
+		dataType: string
+		summarizeBy: none
+		lineageTag: 698ddac5-475b-56d6-a118-cf49e549445a
+		sourceColumn: test
+
+	column passed
+		dataType: boolean
+		summarizeBy: none
+		lineageTag: 04db9510-45a6-5b2d-a8a0-1f081ca50480
+		sourceColumn: passed
+
+	column detail
+		dataType: string
+		summarizeBy: none
+		lineageTag: 90817e6c-9912-5fc7-a3bb-0818d61163f1
+		sourceColumn: detail
+
+
+	partition Checks = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataFolder & "output\tests.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Promoted, {{"test", type text}, {"passed", type logical}, {"detail", type text}}, "en-US")
+				in
+					Typed
+

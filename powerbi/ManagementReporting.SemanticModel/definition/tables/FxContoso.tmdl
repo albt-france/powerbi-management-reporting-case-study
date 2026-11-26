@@ -1,0 +1,31 @@
+table FxContoso
+	lineageTag: 5590e583-5ba6-5a61-af53-e77e54dd3c65
+	isHidden
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: b9efd87e-2ac0-5020-ad64-c92f686e91f7
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UsdToEur
+		dataType: double
+		formatString: 0.0000
+		summarizeBy: none
+		lineageTag: 902ed556-f248-5b6b-b3fe-2411e3f3b33e
+		sourceColumn: UsdToEur
+
+
+	partition FxContoso = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\FxContoso.parquet")),
+					Kept = Table.SelectColumns(Source, {"Date", "UsdToEur"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"Date", type date}, {"UsdToEur", type number}})
+				in
+					Typed
+

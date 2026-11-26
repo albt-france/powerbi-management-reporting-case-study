@@ -1,0 +1,2501 @@
+CustomerKey,GeoAreaKey,Continent,Country,CountryFull,State,Gender,AgeBand,VersionDate
+1902098,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+769402,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+718474,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1995399,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1845355,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1333587,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1808157,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1482765,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+796460,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1816400,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1859475,38,Europe,FR,France,AL,male,35-44,2025-09-30
+210291,566,North America,US,United States,AK,male,65+,2025-09-30
+745533,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+879889,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+856637,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+1372439,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1294989,38,Europe,FR,France,AL,male,25-34,2025-09-30
+986207,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+802653,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+1279828,38,Europe,FR,France,AL,male,65+,2025-09-30
+899403,38,Europe,FR,France,AL,female,45-54,2025-09-30
+292555,38,Europe,FR,France,AL,male,45-54,2025-09-30
+448266,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1609967,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1449789,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+761049,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1292111,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+811546,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+269934,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1558942,38,Europe,FR,France,AL,male,65+,2025-09-30
+29761,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+1896479,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1999104,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+1900376,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1842309,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+1746473,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1522199,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1993862,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+292731,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1600261,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+153196,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+900317,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1692072,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1067349,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+160381,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1319309,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1530825,38,Europe,FR,France,AL,male,65+,2025-09-30
+680424,566,North America,US,United States,AK,female,65+,2025-09-30
+1627421,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+2097170,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1398985,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+1422575,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1927547,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1721694,38,Europe,FR,France,AL,male,18-24,2025-09-30
+1784385,38,Europe,FR,France,AL,male,65+,2025-09-30
+632904,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+26172,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1000870,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+1649574,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+1842351,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+424008,566,North America,US,United States,AK,female,45-54,2025-09-30
+1402548,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1590109,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1419062,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+103822,38,Europe,FR,France,AL,male,18-24,2025-09-30
+776018,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+976435,566,North America,US,United States,AK,male,65+,2025-09-30
+344250,38,Europe,FR,France,AL,female,65+,2025-09-30
+1254327,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+175531,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+924889,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1979226,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1414397,38,Europe,FR,France,AL,male,18-24,2025-09-30
+1645974,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1578537,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1660641,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1598951,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+2012573,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+1850411,38,Europe,FR,France,AL,female,18-24,2025-09-30
+1523490,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1305748,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1765777,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1443460,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1538977,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+131341,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1295110,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1043565,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+711773,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+284803,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+2027293,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+733282,38,Europe,FR,France,AL,male,65+,2025-09-30
+1174271,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+302558,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+273489,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1183923,566,North America,US,United States,AK,male,35-44,2025-09-30
+1833384,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+867810,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1378165,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+636927,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1238930,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1443284,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+501264,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+407297,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+957641,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+557367,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+1279049,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+561524,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+305123,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+824325,38,Europe,FR,France,AL,female,65+,2025-09-30
+1582934,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+452082,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1816058,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1962783,38,Europe,FR,France,AL,male,35-44,2025-09-30
+517261,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1475457,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1941760,38,Europe,FR,France,AL,female,45-54,2025-09-30
+489883,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+890738,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+239968,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+60256,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1342428,38,Europe,FR,France,AL,female,65+,2025-09-30
+338029,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1873056,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+178113,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+121606,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+480968,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+585736,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+449595,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+381614,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+719008,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1645914,38,Europe,FR,France,AL,female,65+,2025-09-30
+1470869,38,Europe,FR,France,AL,female,65+,2025-09-30
+17550,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+843177,38,Europe,FR,France,AL,male,65+,2025-09-30
+1893699,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+279596,38,Europe,FR,France,AL,female,45-54,2025-09-30
+658806,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1302647,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1991736,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+445134,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+91199,566,North America,US,United States,AK,female,55-64,2025-09-30
+1916602,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1833267,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1776359,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+61048,566,North America,US,United States,AK,male,35-44,2025-09-30
+378443,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+863975,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+653896,9,North America,CA,Canada,AB,female,65+,2025-09-30
+216842,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+173752,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+321665,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1673546,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1889061,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+911657,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+57368,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1871445,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+1623579,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+108923,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1932600,38,Europe,FR,France,AL,male,45-54,2025-09-30
+250183,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+899913,566,North America,US,United States,AK,male,45-54,2025-09-30
+1441146,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+222345,38,Europe,FR,France,AL,male,45-54,2025-09-30
+599111,38,Europe,FR,France,AL,female,25-34,2025-09-30
+682575,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+802753,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1265116,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+182690,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+941985,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+847021,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1821165,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1007603,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+400845,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+269088,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+254295,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1867655,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1779885,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+522782,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+625495,566,North America,US,United States,AK,male,18-24,2025-09-30
+1887132,38,Europe,FR,France,AL,male,25-34,2025-09-30
+452541,566,North America,US,United States,AK,male,65+,2025-09-30
+707867,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1524408,38,Europe,FR,France,AL,male,35-44,2025-09-30
+34384,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1561454,38,Europe,FR,France,AL,male,65+,2025-09-30
+1241270,38,Europe,FR,France,AL,female,25-34,2025-09-30
+1558569,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+686153,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+2003724,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1952431,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+642602,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1344850,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1612890,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+433126,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1219460,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+1330447,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+1035117,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+129164,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1635342,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+2011994,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+123176,38,Europe,FR,France,AL,female,25-34,2025-09-30
+1530476,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+284028,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+776740,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1857105,38,Europe,FR,France,AL,female,18-24,2025-09-30
+1842454,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1136251,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+1275902,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+349058,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+611432,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+927831,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1098718,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+36933,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1368016,38,Europe,FR,France,AL,male,25-34,2025-09-30
+913854,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+474910,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1725706,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+393543,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+257705,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+580680,566,North America,US,United States,AK,female,45-54,2025-09-30
+465057,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1744102,38,Europe,FR,France,AL,male,35-44,2025-09-30
+11683,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+26780,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+1994416,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+628618,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+2029373,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1734125,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+27569,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1625896,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1753449,38,Europe,FR,France,AL,female,25-34,2025-09-30
+558890,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1604374,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+2094788,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1415275,38,Europe,FR,France,AL,male,35-44,2025-09-30
+644041,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1707598,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+148436,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+304945,38,Europe,FR,France,AL,male,65+,2025-09-30
+864237,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+1265697,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+789811,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+841186,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+93270,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1555248,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1752740,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1539856,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1295481,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1557172,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+372915,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+315817,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+404492,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+239094,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1224092,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1841480,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1430373,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+521201,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+86188,9,North America,CA,Canada,AB,male,65+,2025-09-30
+412012,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+1964295,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+1417583,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1495128,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+1656150,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+346445,566,North America,US,United States,AK,female,18-24,2025-09-30
+22769,566,North America,US,United States,AK,female,55-64,2025-09-30
+1529228,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+627836,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+1301155,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+733955,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1590424,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1069205,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+366852,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+1755942,9,North America,CA,Canada,AB,female,65+,2025-09-30
+102447,566,North America,US,United States,AK,male,55-64,2025-09-30
+1338286,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1279525,38,Europe,FR,France,AL,male,45-54,2025-09-30
+1002638,38,Europe,FR,France,AL,male,25-34,2025-09-30
+600994,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+421034,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1908979,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+602962,9,North America,CA,Canada,AB,male,65+,2025-09-30
+588301,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+785612,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+494389,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+198574,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+260751,566,North America,US,United States,AK,male,65+,2025-09-30
+197675,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1980151,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+1893067,38,Europe,FR,France,AL,male,18-24,2025-09-30
+627582,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1841370,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+353197,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1426987,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1363997,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+2090366,38,Europe,FR,France,AL,female,65+,2025-09-30
+923596,38,Europe,FR,France,AL,male,25-34,2025-09-30
+825973,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+1740282,38,Europe,FR,France,AL,female,65+,2025-09-30
+1523750,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1025340,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1623939,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+1280314,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+202709,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1896060,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+325720,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1832064,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1863489,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1675507,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1799640,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+407270,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+933087,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+651578,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+509727,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1974936,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+1878691,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+2010398,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1421206,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+146689,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+2066555,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1966546,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1579109,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+938043,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+200822,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+1929619,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+1660120,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+2046175,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+1301549,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+501917,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+1723501,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+874261,38,Europe,FR,France,AL,female,65+,2025-09-30
+528237,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+229519,38,Europe,FR,France,AL,female,65+,2025-09-30
+585104,38,Europe,FR,France,AL,female,25-34,2025-09-30
+59149,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1357280,38,Europe,FR,France,AL,male,18-24,2025-09-30
+2095871,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1905656,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+780705,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+867201,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+84201,566,North America,US,United States,AK,female,65+,2025-09-30
+1463375,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+2012103,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1284506,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+346441,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+642399,566,North America,US,United States,AK,male,25-34,2025-09-30
+547258,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+617914,566,North America,US,United States,AK,female,65+,2025-09-30
+1528183,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+128776,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+779094,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+1311047,38,Europe,FR,France,AL,female,25-34,2025-09-30
+838938,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+936518,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1509311,38,Europe,FR,France,AL,male,65+,2025-09-30
+306195,566,North America,US,United States,AK,male,65+,2025-09-30
+107571,566,North America,US,United States,AK,male,65+,2025-09-30
+202835,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+2752,566,North America,US,United States,AK,male,35-44,2025-09-30
+1365905,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1882891,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1209057,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1670418,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+882120,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+373401,566,North America,US,United States,AK,female,65+,2025-09-30
+419966,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+471581,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+564963,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+1633577,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1712219,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+45532,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+2079147,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1726148,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+250515,38,Europe,FR,France,AL,female,25-34,2025-09-30
+2083695,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+166484,566,North America,US,United States,AK,female,25-34,2025-09-30
+764644,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+896445,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+2073398,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+882376,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+2070876,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+640449,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+1424149,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+836006,566,North America,US,United States,AK,female,55-64,2025-09-30
+1309227,9,North America,CA,Canada,AB,male,65+,2025-09-30
+11414,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1284905,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1908243,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+441117,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+322191,566,North America,US,United States,AK,male,55-64,2025-09-30
+560705,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1318564,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1589075,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1457406,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+2072280,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1616730,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+304902,566,North America,US,United States,AK,male,35-44,2025-09-30
+1600590,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+210674,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+883179,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1527306,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+469663,566,North America,US,United States,AK,female,35-44,2025-09-30
+1455495,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+2062255,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+538862,566,North America,US,United States,AK,male,45-54,2025-09-30
+870725,38,Europe,FR,France,AL,male,45-54,2025-09-30
+1305553,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1931159,38,Europe,FR,France,AL,female,45-54,2025-09-30
+737442,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+668202,566,North America,US,United States,AK,male,25-34,2025-09-30
+1520240,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1954842,9,North America,CA,Canada,AB,male,65+,2025-09-30
+980202,9,North America,CA,Canada,AB,male,65+,2025-09-30
+2066477,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+391936,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+106567,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+389423,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+977636,566,North America,US,United States,AK,female,45-54,2025-09-30
+1724957,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+539673,38,Europe,FR,France,AL,female,55-64,2025-09-30
+310534,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+221175,566,North America,US,United States,AK,male,65+,2025-09-30
+1494345,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1623973,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1761012,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+1703290,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1430866,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+628249,566,North America,US,United States,AK,female,65+,2025-09-30
+813665,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1554199,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+798942,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+248042,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+871686,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1762377,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+149303,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+105677,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+716679,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1025268,38,Europe,FR,France,AL,male,55-64,2025-09-30
+300133,566,North America,US,United States,AK,female,35-44,2025-09-30
+1848634,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1318834,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+414323,566,North America,US,United States,AK,female,35-44,2025-09-30
+1859679,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+80048,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+47320,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+2080240,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1288904,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1543188,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1784567,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1743963,38,Europe,FR,France,AL,female,65+,2025-09-30
+1351891,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+694661,566,North America,US,United States,AK,male,45-54,2025-09-30
+1426741,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1789380,38,Europe,FR,France,AL,female,18-24,2025-09-30
+847118,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1858258,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1863222,38,Europe,FR,France,AL,male,45-54,2025-09-30
+2073276,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+162527,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+37202,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+159911,9,North America,CA,Canada,AB,male,65+,2025-09-30
+780593,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+325180,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+284774,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+540652,38,Europe,FR,France,AL,male,65+,2025-09-30
+426050,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1798235,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+848727,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+153233,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+889606,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+249736,566,North America,US,United States,AK,male,65+,2025-09-30
+1909470,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+136749,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1048288,38,Europe,FR,France,AL,female,65+,2025-09-30
+1507181,38,Europe,FR,France,AL,female,25-34,2025-09-30
+496371,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+123560,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+833222,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+177125,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+320352,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+1409167,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+683148,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+816194,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1749756,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+1954947,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1723278,38,Europe,FR,France,AL,male,35-44,2025-09-30
+388742,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1476057,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1628236,38,Europe,FR,France,AL,female,55-64,2025-09-30
+869203,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+357530,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1225123,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1409332,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+851416,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+2096056,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+470292,38,Europe,FR,France,AL,male,25-34,2025-09-30
+985323,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+523376,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+2004694,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1332557,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+938192,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+66124,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1736156,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+664370,566,North America,US,United States,AK,female,65+,2025-09-30
+1921354,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+287499,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+355725,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+169463,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+382783,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+897418,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1530109,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+775309,566,North America,US,United States,AK,male,45-54,2025-09-30
+659502,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+1354585,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1999533,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+820405,566,North America,US,United States,AK,male,45-54,2025-09-30
+748121,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1608751,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1319782,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+517672,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1817120,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1448129,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+897929,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+244730,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1751609,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+542839,38,Europe,FR,France,AL,male,45-54,2025-09-30
+1456294,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+841047,566,North America,US,United States,AK,female,45-54,2025-09-30
+960147,9,North America,CA,Canada,AB,male,65+,2025-09-30
+810602,566,North America,US,United States,AK,male,25-34,2025-09-30
+1350457,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+645972,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+666056,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1942884,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+57979,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+39090,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1028325,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+419568,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1980858,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+454197,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1838555,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+825493,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+252544,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+595909,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+320751,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+545051,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1400659,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1340925,38,Europe,FR,France,AL,male,65+,2025-09-30
+1561687,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+914738,38,Europe,FR,France,AL,male,45-54,2025-09-30
+957224,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1443360,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+1488961,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+87447,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1702500,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1874379,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+1722851,38,Europe,FR,France,AL,female,25-34,2025-09-30
+574656,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1782192,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1878301,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+68469,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1560336,38,Europe,FR,France,AL,female,55-64,2025-09-30
+36031,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+448665,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1439004,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+892696,566,North America,US,United States,AK,female,25-34,2025-09-30
+5963,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1614458,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1013052,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1294366,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1498736,38,Europe,FR,France,AL,male,65+,2025-09-30
+460052,566,North America,US,United States,AK,male,65+,2025-09-30
+1090558,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1839342,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+2089304,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+88439,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1231901,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+2029946,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+598716,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+208480,566,North America,US,United States,AK,male,55-64,2025-09-30
+938889,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1014309,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1127025,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+198082,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+2071262,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+93487,38,Europe,FR,France,AL,male,35-44,2025-09-30
+473381,566,North America,US,United States,AK,male,55-64,2025-09-30
+735055,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1857946,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1242330,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1461128,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+8387,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+33209,566,North America,US,United States,AK,female,65+,2025-09-30
+7793,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1601420,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1538488,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1604451,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+434758,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+852735,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1551807,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+833307,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+357985,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+875183,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1672039,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+156937,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1335992,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+413140,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+67334,38,Europe,FR,France,AL,male,55-64,2025-09-30
+20186,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+679433,566,North America,US,United States,AK,female,25-34,2025-09-30
+1476055,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+131356,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1817109,38,Europe,FR,France,AL,female,18-24,2025-09-30
+1725930,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+355949,38,Europe,FR,France,AL,female,55-64,2025-09-30
+651199,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1381880,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+420855,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1362445,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1167837,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+63193,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+2023823,38,Europe,FR,France,AL,female,35-44,2025-09-30
+251029,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1582176,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1194104,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1643800,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+386939,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+1206152,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+250033,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1473337,38,Europe,FR,France,AL,male,55-64,2025-09-30
+555166,38,Europe,FR,France,AL,female,25-34,2025-09-30
+196079,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1618825,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+302333,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1950043,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+142100,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1923726,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+456934,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+613031,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1884907,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+877882,566,North America,US,United States,AK,male,18-24,2025-09-30
+614366,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+536920,566,North America,US,United States,AK,male,55-64,2025-09-30
+764333,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+164358,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1952986,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+2091360,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1071729,38,Europe,FR,France,AL,male,18-24,2025-09-30
+630131,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+115587,566,North America,US,United States,AK,male,18-24,2025-09-30
+1914457,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+1525051,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1580673,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1288226,9,North America,CA,Canada,AB,male,65+,2025-09-30
+347226,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+898647,38,Europe,FR,France,AL,female,55-64,2025-09-30
+121798,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1190978,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+486662,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1751291,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1271449,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+449101,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1907992,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+80245,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1303273,9,North America,CA,Canada,AB,male,65+,2025-09-30
+393569,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1374268,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+2016552,38,Europe,FR,France,AL,female,45-54,2025-09-30
+745498,566,North America,US,United States,AK,female,35-44,2025-09-30
+1739746,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1817842,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+2014367,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+1377504,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+241211,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+273121,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1158342,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1972312,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+427380,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+508603,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+591445,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+209094,566,North America,US,United States,AK,male,65+,2025-09-30
+802268,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+1045007,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+599413,566,North America,US,United States,AK,female,25-34,2025-09-30
+21356,566,North America,US,United States,AK,female,18-24,2025-09-30
+1381558,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1631320,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+579688,38,Europe,FR,France,AL,female,45-54,2025-09-30
+3574,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1644198,38,Europe,FR,France,AL,female,45-54,2025-09-30
+228329,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+95867,566,North America,US,United States,AK,female,35-44,2025-09-30
+1340885,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1199180,566,North America,US,United States,AK,male,45-54,2025-09-30
+1797548,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+99310,9,North America,CA,Canada,AB,male,65+,2025-09-30
+360341,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1003047,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1486154,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+1058023,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+2011854,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1265855,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1471789,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+837093,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1511110,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1835086,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+781716,38,Europe,FR,France,AL,female,65+,2025-09-30
+1727591,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1004149,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1755781,38,Europe,FR,France,AL,female,25-34,2025-09-30
+1558548,38,Europe,FR,France,AL,female,65+,2025-09-30
+1738785,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1485872,38,Europe,FR,France,AL,female,65+,2025-09-30
+1673654,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+117467,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+1186834,566,North America,US,United States,AK,female,55-64,2025-09-30
+795002,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1295475,38,Europe,FR,France,AL,female,45-54,2025-09-30
+433278,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+2022583,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+479769,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+1278512,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1100293,566,North America,US,United States,AK,female,18-24,2025-09-30
+1109776,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1051396,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1016659,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+837188,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+314516,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+613870,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+513083,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+420269,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1609035,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+700404,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+167001,566,North America,US,United States,AK,male,18-24,2025-09-30
+1752164,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+1576369,9,North America,CA,Canada,AB,male,65+,2025-09-30
+339805,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1536166,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+316170,38,Europe,FR,France,AL,male,25-34,2025-09-30
+217070,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+431982,566,North America,US,United States,AK,female,18-24,2025-09-30
+1587070,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1800747,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+579448,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+249032,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+783926,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1462380,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+432966,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1243373,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1459122,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+1259947,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1207017,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+271256,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+456247,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1986234,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+737638,38,Europe,FR,France,AL,female,65+,2025-09-30
+1686263,38,Europe,FR,France,AL,male,25-34,2025-09-30
+315554,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1954830,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+496532,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+693412,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+1711704,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+1334282,38,Europe,FR,France,AL,male,35-44,2025-09-30
+496950,566,North America,US,United States,AK,female,65+,2025-09-30
+707817,566,North America,US,United States,AK,female,25-34,2025-09-30
+1356450,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+963218,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+1361034,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+965200,38,Europe,FR,France,AL,female,65+,2025-09-30
+210461,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1795434,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+508845,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1088977,566,North America,US,United States,AK,female,45-54,2025-09-30
+1016652,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1969986,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+671498,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+2097508,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+113066,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1423701,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1324336,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1287760,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1208219,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1757766,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+1376162,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+481485,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1640311,38,Europe,FR,France,AL,male,65+,2025-09-30
+1835693,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1714044,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+2057840,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+542548,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1119827,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+473399,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+204930,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+894971,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1556963,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1437420,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1385085,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+170937,566,North America,US,United States,AK,male,18-24,2025-09-30
+913668,38,Europe,FR,France,AL,male,65+,2025-09-30
+1879691,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+241413,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+444684,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+1432126,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1639682,38,Europe,FR,France,AL,female,18-24,2025-09-30
+1400681,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+45666,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+666682,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+269559,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1130933,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1496343,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+222381,566,North America,US,United States,AK,female,65+,2025-09-30
+342959,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1690576,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+23141,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1325632,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+253775,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+557717,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+2045582,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+414466,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+910283,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1912448,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1732308,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1031459,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1618870,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1100807,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+130968,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1481108,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+899500,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1231233,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+866915,566,North America,US,United States,AK,male,18-24,2025-09-30
+1785478,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+773827,9,North America,CA,Canada,AB,male,65+,2025-09-30
+412657,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+1752850,38,Europe,FR,France,AL,male,65+,2025-09-30
+907885,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1774784,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1835522,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+112730,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1784672,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+290892,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+647788,566,North America,US,United States,AK,female,45-54,2025-09-30
+510958,38,Europe,FR,France,AL,male,65+,2025-09-30
+380540,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+177304,566,North America,US,United States,AK,male,65+,2025-09-30
+1435713,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1559025,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1097002,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+686664,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1542749,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+1262799,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+599128,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+94988,566,North America,US,United States,AK,male,65+,2025-09-30
+2015291,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+742876,566,North America,US,United States,AK,male,45-54,2025-09-30
+1558973,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+2034953,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1628743,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+370482,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+519173,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1386276,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+799695,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+856569,566,North America,US,United States,AK,female,65+,2025-09-30
+2039670,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1944366,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+48167,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1210497,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+2091030,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+697188,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+352280,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1838473,38,Europe,FR,France,AL,female,18-24,2025-09-30
+1729215,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+1043127,38,Europe,FR,France,AL,female,55-64,2025-09-30
+2031571,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+86995,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1593233,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+435359,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+192443,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+272982,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1356610,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1614172,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1203192,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1720626,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+221789,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1481731,38,Europe,FR,France,AL,male,65+,2025-09-30
+418191,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+2009699,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+334223,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1188146,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+304141,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+224426,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1088890,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1731826,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+630961,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1931766,38,Europe,FR,France,AL,female,65+,2025-09-30
+665658,566,North America,US,United States,AK,female,18-24,2025-09-30
+882790,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+388109,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1098827,38,Europe,FR,France,AL,female,55-64,2025-09-30
+48067,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1241003,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+1524575,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+631596,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+1143920,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1340514,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+949222,566,North America,US,United States,AK,male,55-64,2025-09-30
+1447183,38,Europe,FR,France,AL,male,65+,2025-09-30
+1606410,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+273338,38,Europe,FR,France,AL,male,55-64,2025-09-30
+126169,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+665178,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1277820,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+174314,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1981703,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+82861,38,Europe,FR,France,AL,male,18-24,2025-09-30
+393622,566,North America,US,United States,AK,male,35-44,2025-09-30
+534876,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+1426109,38,Europe,FR,France,AL,female,45-54,2025-09-30
+869836,38,Europe,FR,France,AL,female,25-34,2025-09-30
+13375,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1262416,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+368319,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+602584,566,North America,US,United States,AK,male,65+,2025-09-30
+307333,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1407698,38,Europe,FR,France,AL,female,65+,2025-09-30
+1867593,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+405785,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+470758,566,North America,US,United States,AK,male,45-54,2025-09-30
+1041679,38,Europe,FR,France,AL,female,55-64,2025-09-30
+406546,38,Europe,FR,France,AL,female,65+,2025-09-30
+457574,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1247195,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+1080550,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1426460,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1540742,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+2054053,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1290112,38,Europe,FR,France,AL,male,65+,2025-09-30
+587850,566,North America,US,United States,AK,female,65+,2025-09-30
+159259,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+663853,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+530585,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+2046098,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1533167,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+1474708,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1266356,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+332280,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+832790,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+407448,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1349736,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+1291158,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+923996,566,North America,US,United States,AK,male,65+,2025-09-30
+740575,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+12155,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1857977,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+740648,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1911099,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+403903,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+111237,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+519215,38,Europe,FR,France,AL,female,65+,2025-09-30
+62113,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+17432,566,North America,US,United States,AK,male,65+,2025-09-30
+1347984,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1457293,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+292093,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1626031,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1750565,9,North America,CA,Canada,AB,male,65+,2025-09-30
+906288,566,North America,US,United States,AK,male,65+,2025-09-30
+102759,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+326664,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1680136,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1335053,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+2086223,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+244554,38,Europe,FR,France,AL,male,25-34,2025-09-30
+167291,38,Europe,FR,France,AL,female,65+,2025-09-30
+502206,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1428651,38,Europe,FR,France,AL,female,65+,2025-09-30
+377320,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+630107,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1773638,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+461183,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+1545650,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1706096,38,Europe,FR,France,AL,female,35-44,2025-09-30
+971348,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+777501,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1183665,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1248108,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+8018,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1648236,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+1424519,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+248294,38,Europe,FR,France,AL,female,25-34,2025-09-30
+539170,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+201386,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+111267,38,Europe,FR,France,AL,female,65+,2025-09-30
+631088,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1247807,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+141145,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1885656,38,Europe,FR,France,AL,male,45-54,2025-09-30
+739539,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+542644,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+927448,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+276624,566,North America,US,United States,AK,female,18-24,2025-09-30
+1398371,38,Europe,FR,France,AL,male,18-24,2025-09-30
+1987502,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+296785,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+2082996,38,Europe,FR,France,AL,female,65+,2025-09-30
+207062,566,North America,US,United States,AK,female,35-44,2025-09-30
+1865530,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+522098,566,North America,US,United States,AK,male,65+,2025-09-30
+950135,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+419044,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+878181,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1749240,38,Europe,FR,France,AL,male,65+,2025-09-30
+42691,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+482361,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+260763,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+1319233,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+232281,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+1269299,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1817746,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+567762,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+842548,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+742864,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+2068071,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+808024,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+518835,566,North America,US,United States,AK,female,65+,2025-09-30
+1023655,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+805281,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+573530,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1429437,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1744094,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+903701,38,Europe,FR,France,AL,male,18-24,2025-09-30
+656029,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1824193,38,Europe,FR,France,AL,male,35-44,2025-09-30
+1044456,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1878580,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+382224,38,Europe,FR,France,AL,male,65+,2025-09-30
+574905,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1493679,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1163125,566,North America,US,United States,AK,female,25-34,2025-09-30
+1655064,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1540476,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1990960,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+651833,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+191364,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+212547,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1689482,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+617532,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+916410,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1835374,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1450009,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+1251330,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+1546184,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1896555,38,Europe,FR,France,AL,male,25-34,2025-09-30
+262228,38,Europe,FR,France,AL,female,35-44,2025-09-30
+839619,38,Europe,FR,France,AL,female,65+,2025-09-30
+1259213,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+873340,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+458891,566,North America,US,United States,AK,male,35-44,2025-09-30
+1072312,38,Europe,FR,France,AL,female,65+,2025-09-30
+318966,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+247809,38,Europe,FR,France,AL,male,25-34,2025-09-30
+807388,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+643287,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1440779,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+1472174,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+1814165,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+105923,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+778825,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1036364,566,North America,US,United States,AK,male,35-44,2025-09-30
+1480719,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+2080519,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+26843,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+299025,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1876190,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+489920,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+115858,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+155916,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+252052,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+724586,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+196664,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1075286,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1543709,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+2060249,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+815412,566,North America,US,United States,AK,female,25-34,2025-09-30
+1957992,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+2059525,38,Europe,FR,France,AL,female,65+,2025-09-30
+1873146,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+55444,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+289543,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1797913,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+1977001,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+199147,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1682860,38,Europe,FR,France,AL,male,65+,2025-09-30
+1999136,38,Europe,FR,France,AL,male,65+,2025-09-30
+1553215,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+597574,38,Europe,FR,France,AL,male,65+,2025-09-30
+325054,38,Europe,FR,France,AL,male,45-54,2025-09-30
+552263,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+466259,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1845599,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1258749,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1395114,38,Europe,FR,France,AL,female,35-44,2025-09-30
+939376,38,Europe,FR,France,AL,female,65+,2025-09-30
+358608,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+101595,566,North America,US,United States,AK,female,25-34,2025-09-30
+705594,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1980107,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+147024,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1797520,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+442111,566,North America,US,United States,AK,male,18-24,2025-09-30
+1800767,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+344288,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1360896,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+593797,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+691909,9,North America,CA,Canada,AB,female,65+,2025-09-30
+608387,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1552277,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1625630,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1918238,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+542368,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+162597,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1819065,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1693109,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+429505,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+992467,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1605265,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+843448,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1547099,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1280106,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+785725,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+1014294,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1289412,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1616463,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+246460,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1256370,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1511518,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+307867,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+205094,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1611538,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1094317,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1191821,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1288669,38,Europe,FR,France,AL,female,65+,2025-09-30
+639818,566,North America,US,United States,AK,male,45-54,2025-09-30
+472444,38,Europe,FR,France,AL,male,65+,2025-09-30
+1629850,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+2003839,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+359430,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1421304,38,Europe,FR,France,AL,female,65+,2025-09-30
+1160471,38,Europe,FR,France,AL,male,35-44,2025-09-30
+1154108,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1217089,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+231716,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+581145,38,Europe,FR,France,AL,male,65+,2025-09-30
+268409,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1389992,38,Europe,FR,France,AL,male,18-24,2025-09-30
+1290521,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+320540,38,Europe,FR,France,AL,male,18-24,2025-09-30
+457289,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+638307,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1240934,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1707097,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1945780,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+851785,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+194712,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1783379,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1590284,38,Europe,FR,France,AL,female,65+,2025-09-30
+386798,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1634888,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+552853,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+390711,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1216806,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1309933,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+990453,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+864131,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+254012,38,Europe,FR,France,AL,female,25-34,2025-09-30
+1508760,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+264291,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1731676,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+693840,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+27685,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+579779,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+1026152,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+2025585,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1721330,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1177555,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+311622,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+23398,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1087202,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+214174,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1484770,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+725351,38,Europe,FR,France,AL,female,65+,2025-09-30
+198163,9,North America,CA,Canada,AB,male,65+,2025-09-30
+2022277,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+399984,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+926523,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+457691,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+466350,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+340315,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+173986,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+939318,566,North America,US,United States,AK,male,55-64,2025-09-30
+1447217,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+217901,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+511400,566,North America,US,United States,AK,female,45-54,2025-09-30
+302236,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1527119,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+432363,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+862342,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1798227,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1461745,38,Europe,FR,France,AL,female,65+,2025-09-30
+972112,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+630706,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+448580,566,North America,US,United States,AK,female,18-24,2025-09-30
+1964027,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+2042530,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+195735,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1199162,566,North America,US,United States,AK,female,65+,2025-09-30
+1672786,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+740663,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+250525,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1680880,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+679091,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1928583,38,Europe,FR,France,AL,male,45-54,2025-09-30
+400670,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+149572,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+610721,566,North America,US,United States,AK,female,65+,2025-09-30
+66781,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1986633,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+361180,566,North America,US,United States,AK,female,55-64,2025-09-30
+2012742,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+1684109,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+735716,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+301978,38,Europe,FR,France,AL,male,45-54,2025-09-30
+667953,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+860752,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+26115,566,North America,US,United States,AK,female,35-44,2025-09-30
+1470186,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+225075,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+314077,38,Europe,FR,France,AL,male,35-44,2025-09-30
+335731,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+651568,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1698151,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1303146,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+230083,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1961668,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+688414,566,North America,US,United States,AK,male,45-54,2025-09-30
+42918,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1432917,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1861969,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+655924,566,North America,US,United States,AK,male,55-64,2025-09-30
+997324,38,Europe,FR,France,AL,female,65+,2025-09-30
+809180,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1476958,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+561024,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+277331,38,Europe,FR,France,AL,male,65+,2025-09-30
+816104,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1220709,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1848811,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1601847,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1525880,9,North America,CA,Canada,AB,female,65+,2025-09-30
+547858,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+1358,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1707111,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1896316,9,North America,CA,Canada,AB,male,65+,2025-09-30
+410314,566,North America,US,United States,AK,male,55-64,2025-09-30
+2070584,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1409939,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1173406,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1513290,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1200706,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1564239,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1303414,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+1281683,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+501060,38,Europe,FR,France,AL,female,65+,2025-09-30
+414499,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+858947,566,North America,US,United States,AK,female,55-64,2025-09-30
+596672,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+38478,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+691943,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1654114,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1000636,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+377490,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+520957,566,North America,US,United States,AK,female,25-34,2025-09-30
+648121,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1375420,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1730072,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+942280,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+132894,38,Europe,FR,France,AL,male,65+,2025-09-30
+1172490,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1419650,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+263049,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1668444,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+2003515,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+92703,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1865239,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1496966,38,Europe,FR,France,AL,male,65+,2025-09-30
+824979,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+451984,566,North America,US,United States,AK,male,65+,2025-09-30
+877347,38,Europe,FR,France,AL,female,65+,2025-09-30
+316730,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+754724,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+1284928,38,Europe,FR,France,AL,male,65+,2025-09-30
+1615721,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+131137,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+1563815,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+584762,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+672649,566,North America,US,United States,AK,male,45-54,2025-09-30
+401787,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1017169,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1940241,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1138588,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1292479,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+717252,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+1573369,38,Europe,FR,France,AL,male,45-54,2025-09-30
+247655,38,Europe,FR,France,AL,male,45-54,2025-09-30
+110458,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+715267,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1010935,566,North America,US,United States,AK,female,55-64,2025-09-30
+1725412,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1379405,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+302855,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+747308,38,Europe,FR,France,AL,male,65+,2025-09-30
+56218,38,Europe,FR,France,AL,female,65+,2025-09-30
+1391987,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+31888,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+1364214,38,Europe,FR,France,AL,female,25-34,2025-09-30
+795934,566,North America,US,United States,AK,female,18-24,2025-09-30
+1246234,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1511287,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1968223,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+415580,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+454966,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1507539,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+232675,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+1461156,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1259778,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1290140,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+598225,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+311195,566,North America,US,United States,AK,male,35-44,2025-09-30
+895825,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+1614535,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+1455786,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+867281,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1911491,38,Europe,FR,France,AL,male,65+,2025-09-30
+238047,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+491741,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1968070,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1491597,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1974995,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+932706,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+558156,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+442628,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1206012,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+279305,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+815354,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+655198,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+1457005,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1685275,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+1999830,38,Europe,FR,France,AL,male,65+,2025-09-30
+1024170,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1670009,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+883519,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+1346763,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1228199,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1072154,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+435790,38,Europe,FR,France,AL,female,65+,2025-09-30
+389923,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+329411,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+372512,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+1105169,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+478237,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+121355,566,North America,US,United States,AK,female,65+,2025-09-30
+362136,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+685832,566,North America,US,United States,AK,female,35-44,2025-09-30
+398661,38,Europe,FR,France,AL,female,18-24,2025-09-30
+2011579,38,Europe,FR,France,AL,female,65+,2025-09-30
+174844,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1829145,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+807616,566,North America,US,United States,AK,male,45-54,2025-09-30
+1633605,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+832278,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1837379,38,Europe,FR,France,AL,male,55-64,2025-09-30
+792275,38,Europe,FR,France,AL,male,35-44,2025-09-30
+1275029,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1681981,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+443778,38,Europe,FR,France,AL,male,65+,2025-09-30
+1383850,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1122801,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+921721,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1491049,38,Europe,FR,France,AL,male,65+,2025-09-30
+585170,38,Europe,FR,France,AL,female,65+,2025-09-30
+1034913,566,North America,US,United States,AK,female,35-44,2025-09-30
+1210920,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+649755,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+852158,38,Europe,FR,France,AL,female,65+,2025-09-30
+1237826,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+547163,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+1280190,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+836897,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+535342,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+6368,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1843478,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+191229,38,Europe,FR,France,AL,female,18-24,2025-09-30
+429793,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+465929,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+845028,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1305377,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+545076,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+1234811,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1421208,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1615622,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+225449,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+963345,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1723246,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+638068,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+11293,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+88199,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+885731,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+519589,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+1333950,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+796329,38,Europe,FR,France,AL,female,55-64,2025-09-30
+670365,566,North America,US,United States,AK,male,35-44,2025-09-30
+1269181,38,Europe,FR,France,AL,female,65+,2025-09-30
+663457,566,North America,US,United States,AK,female,18-24,2025-09-30
+1621782,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+1972315,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+1797016,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+967418,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+382336,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1835728,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1851813,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+144864,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1409257,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+381367,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+176731,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+1814634,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+2065655,38,Europe,FR,France,AL,female,55-64,2025-09-30
+228946,38,Europe,FR,France,AL,female,25-34,2025-09-30
+1324316,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1665020,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1665663,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+784348,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+579073,566,North America,US,United States,AK,female,65+,2025-09-30
+1121587,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+202010,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+864875,566,North America,US,United States,AK,female,18-24,2025-09-30
+498399,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1147036,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+603128,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+590496,566,North America,US,United States,AK,female,45-54,2025-09-30
+1874125,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1529129,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1721250,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+11301,38,Europe,FR,France,AL,female,65+,2025-09-30
+1880039,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+113187,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+887596,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+2025770,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+488184,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1757297,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1908070,38,Europe,FR,France,AL,female,65+,2025-09-30
+1502956,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1417407,38,Europe,FR,France,AL,male,35-44,2025-09-30
+1949142,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+534569,38,Europe,FR,France,AL,female,65+,2025-09-30
+46584,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+1303536,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+1428846,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+134355,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+782239,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+686700,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+2037975,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1487547,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1457994,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1540277,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+310475,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+604406,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+557072,566,North America,US,United States,AK,male,45-54,2025-09-30
+1974407,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1840015,38,Europe,FR,France,AL,male,25-34,2025-09-30
+295245,38,Europe,FR,France,AL,male,35-44,2025-09-30
+59072,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+433138,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1425780,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+657075,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1700173,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+2079154,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1463976,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1658524,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+651056,9,North America,CA,Canada,AB,female,65+,2025-09-30
+698050,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1013693,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+896728,38,Europe,FR,France,AL,male,65+,2025-09-30
+240025,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+1712707,38,Europe,FR,France,AL,female,65+,2025-09-30
+1279676,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1455856,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+716698,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1287013,38,Europe,FR,France,AL,male,65+,2025-09-30
+583324,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+624716,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+690443,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1403062,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+91237,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+189293,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+1000307,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+203594,38,Europe,FR,France,AL,female,65+,2025-09-30
+48903,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1934621,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+888753,566,North America,US,United States,AK,male,45-54,2025-09-30
+1782615,38,Europe,FR,France,AL,male,55-64,2025-09-30
+399441,566,North America,US,United States,AK,male,45-54,2025-09-30
+280880,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+893506,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+803950,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+1056295,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+712507,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+1866064,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1601397,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+163624,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1352234,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+283294,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+1836872,38,Europe,FR,France,AL,female,45-54,2025-09-30
+587299,566,North America,US,United States,AK,female,65+,2025-09-30
+1055333,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1908378,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1082173,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+486731,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+487550,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+1064008,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1206625,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+2067757,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1564746,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1820860,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+363955,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+833024,566,North America,US,United States,AK,female,35-44,2025-09-30
+1927496,9,North America,CA,Canada,AB,male,65+,2025-09-30
+219248,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1494830,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+843351,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+689643,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+2057054,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+125546,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+19430,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+1862222,9,North America,CA,Canada,AB,female,65+,2025-09-30
+735825,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1534125,38,Europe,FR,France,AL,male,35-44,2025-09-30
+181009,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+560730,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+570649,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+1034738,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+1687904,38,Europe,FR,France,AL,male,65+,2025-09-30
+421461,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+398467,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+1474410,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+1039836,38,Europe,FR,France,AL,male,65+,2025-09-30
+1030199,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+91367,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+355686,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+2094085,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+128775,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+610762,566,North America,US,United States,AK,male,65+,2025-09-30
+90727,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+7299,38,Europe,FR,France,AL,female,35-44,2025-09-30
+628944,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+2085572,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+200692,566,North America,US,United States,AK,male,35-44,2025-09-30
+1790567,38,Europe,FR,France,AL,male,35-44,2025-09-30
+1886156,38,Europe,FR,France,AL,female,25-34,2025-09-30
+1921353,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+136376,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+193881,566,North America,US,United States,AK,male,45-54,2025-09-30
+1078485,566,North America,US,United States,AK,female,18-24,2025-09-30
+327675,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+78492,38,Europe,FR,France,AL,male,65+,2025-09-30
+596194,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1029447,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1684867,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1521993,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1264846,38,Europe,FR,France,AL,male,65+,2025-09-30
+1865463,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+850697,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+592622,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1167123,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1267292,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+299317,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+38231,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1261279,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+912471,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+835258,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+747581,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+910875,566,North America,US,United States,AK,female,45-54,2025-09-30
+492788,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1162695,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+731655,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+370980,38,Europe,FR,France,AL,male,45-54,2025-09-30
+7383,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1125300,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+852291,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+1564650,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1456884,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+68398,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1437877,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1436493,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+366975,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+9053,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+386416,38,Europe,FR,France,AL,female,35-44,2025-09-30
+41107,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1159933,566,North America,US,United States,AK,female,25-34,2025-09-30
+496856,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1425305,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+937893,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1656864,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+254160,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+921816,9,North America,CA,Canada,AB,female,65+,2025-09-30
+2000760,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+771875,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1083900,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1982272,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+1046098,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1662302,38,Europe,FR,France,AL,male,45-54,2025-09-30
+1392232,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1969414,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1533316,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1073630,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1593407,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1650589,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1958249,38,Europe,FR,France,AL,female,65+,2025-09-30
+414998,566,North America,US,United States,AK,female,65+,2025-09-30
+2046208,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+362698,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+358678,38,Europe,FR,France,AL,female,65+,2025-09-30
+1783736,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+1494329,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+107489,566,North America,US,United States,AK,female,55-64,2025-09-30
+1937520,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+217520,566,North America,US,United States,AK,female,45-54,2025-09-30
+802916,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1914412,38,Europe,FR,France,AL,male,65+,2025-09-30
+567816,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1443628,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+420870,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1845420,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1972903,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1810614,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+1089513,38,Europe,FR,France,AL,female,18-24,2025-09-30
+566682,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1718498,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+500099,38,Europe,FR,France,AL,male,25-34,2025-09-30
+896333,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1865212,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1639602,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1838082,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+543403,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1500236,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1981534,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1052502,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1571126,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1339784,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+443619,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1962803,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+579373,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1762499,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1764255,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+144138,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1575121,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+979696,38,Europe,FR,France,AL,female,45-54,2025-09-30
+221073,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+2050517,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+626320,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+977814,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1268550,38,Europe,FR,France,AL,male,65+,2025-09-30
+688901,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+976889,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1969372,38,Europe,FR,France,AL,female,65+,2025-09-30
+311549,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+702179,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+403295,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+645575,566,North America,US,United States,AK,female,18-24,2025-09-30
+2077052,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1470155,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1554205,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1040882,38,Europe,FR,France,AL,male,65+,2025-09-30
+400027,566,North America,US,United States,AK,male,25-34,2025-09-30
+1417460,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1762052,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+223109,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+100938,38,Europe,FR,France,AL,male,55-64,2025-09-30
+386580,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+214000,38,Europe,FR,France,AL,male,35-44,2025-09-30
+317867,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1880812,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+659998,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+367182,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+629812,566,North America,US,United States,AK,male,18-24,2025-09-30
+1519091,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1983088,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+1655908,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+402354,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+537668,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1465976,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1660819,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+353803,566,North America,US,United States,AK,female,55-64,2025-09-30
+2017907,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+2075785,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1359412,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+396096,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1976089,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+1977020,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1525475,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+708380,566,North America,US,United States,AK,male,45-54,2025-09-30
+778955,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1583624,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1437060,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+1545517,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1920108,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+403262,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1276235,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+1593068,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1720586,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+874872,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1917322,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1899064,38,Europe,FR,France,AL,female,65+,2025-09-30
+984982,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+759171,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+2010921,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+1717439,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+439263,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+520486,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+408262,566,North America,US,United States,AK,male,35-44,2025-09-30
+232876,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1162565,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1096117,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+205890,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1678728,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+441786,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1766532,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+642393,566,North America,US,United States,AK,female,65+,2025-09-30
+1823787,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1965541,38,Europe,FR,France,AL,female,45-54,2025-09-30
+945948,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+680374,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+596610,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1858492,38,Europe,FR,France,AL,male,35-44,2025-09-30
+842453,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+452594,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1324944,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+121665,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+353471,566,North America,US,United States,AK,female,65+,2025-09-30
+1367553,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+976232,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1099080,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+456123,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1682529,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+47586,566,North America,US,United States,AK,female,18-24,2025-09-30
+1302748,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+626605,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+1427022,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+2079489,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+404478,38,Europe,FR,France,AL,male,25-34,2025-09-30
+590508,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1066352,38,Europe,FR,France,AL,male,18-24,2025-09-30
+1027947,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+110283,38,Europe,FR,France,AL,male,65+,2025-09-30
+1962575,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+2021488,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1881860,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+900601,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1904889,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+194447,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1952270,38,Europe,FR,France,AL,male,45-54,2025-09-30
+641329,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+366394,22,Europe,DE,Germany,BB,female,18-24,2025-09-30
+242924,38,Europe,FR,France,AL,male,65+,2025-09-30
+1401264,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+847278,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1100919,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+471179,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1373906,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+344770,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1956886,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+382828,38,Europe,FR,France,AL,female,65+,2025-09-30
+557789,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+205307,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1353464,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1857973,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+204887,566,North America,US,United States,AK,female,45-54,2025-09-30
+1491981,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+2077514,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1448241,9,North America,CA,Canada,AB,male,65+,2025-09-30
+320992,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1958373,38,Europe,FR,France,AL,female,25-34,2025-09-30
+869875,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+969321,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+1092148,566,North America,US,United States,AK,male,18-24,2025-09-30
+1597394,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+827233,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1630612,38,Europe,FR,France,AL,male,55-64,2025-09-30
+308924,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+2054766,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+1169708,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1186508,38,Europe,FR,France,AL,female,65+,2025-09-30
+461854,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+572354,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+1681422,38,Europe,FR,France,AL,female,25-34,2025-09-30
+835913,38,Europe,FR,France,AL,male,45-54,2025-09-30
+1897069,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+182876,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1792812,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1870626,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1923668,38,Europe,FR,France,AL,male,55-64,2025-09-30
+731890,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1067135,566,North America,US,United States,AK,female,55-64,2025-09-30
+1730218,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+1813662,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+379622,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1382971,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1141123,566,North America,US,United States,AK,female,55-64,2025-09-30
+1406558,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+913288,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1401587,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1234274,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1442961,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1295171,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+1516143,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1524500,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1269467,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+527896,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+526450,566,North America,US,United States,AK,female,65+,2025-09-30
+1402772,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1669482,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+86473,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1365677,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1872265,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+727588,566,North America,US,United States,AK,male,65+,2025-09-30
+778461,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+160161,9,North America,CA,Canada,AB,female,65+,2025-09-30
+2064207,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1821615,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1339310,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+869543,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+499103,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+1294170,38,Europe,FR,France,AL,male,65+,2025-09-30
+727923,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1846858,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+330959,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+842173,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1894781,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1561032,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+88749,38,Europe,FR,France,AL,female,25-34,2025-09-30
+1735013,38,Europe,FR,France,AL,male,65+,2025-09-30
+565745,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1956180,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+890136,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1539470,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+225405,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+533214,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1477877,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+103048,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1860383,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1861389,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+180792,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+774244,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+1943874,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1890803,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+365209,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1879499,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+680184,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1357968,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1635034,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+570813,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1345876,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+128118,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+482462,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+376957,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+510951,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+2057942,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+619648,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1993023,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1435370,9,North America,CA,Canada,AB,male,65+,2025-09-30
+446428,566,North America,US,United States,AK,male,65+,2025-09-30
+821312,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+272677,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1231162,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1341865,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+779613,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1348413,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+156992,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1347261,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+1173181,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+568800,38,Europe,FR,France,AL,female,45-54,2025-09-30
+511213,1,Australia,AU,Australia,ACT,male,18-24,2025-09-30
+1232901,38,Europe,FR,France,AL,female,65+,2025-09-30
+1349820,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+649335,9,North America,CA,Canada,AB,male,65+,2025-09-30
+326111,566,North America,US,United States,AK,male,55-64,2025-09-30
+80847,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+830135,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1355429,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1128333,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1727401,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+623241,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+2000514,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1991460,38,Europe,FR,France,AL,female,25-34,2025-09-30
+580156,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1452735,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1516926,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1048031,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1226035,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1082840,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1594673,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1891105,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+102989,566,North America,US,United States,AK,male,55-64,2025-09-30
+171553,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1477291,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+118678,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1653109,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+214002,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1485880,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1621416,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1579215,38,Europe,FR,France,AL,female,65+,2025-09-30
+390628,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1193397,38,Europe,FR,France,AL,male,65+,2025-09-30
+760101,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1460155,38,Europe,FR,France,AL,female,65+,2025-09-30
+671448,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+401873,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1787655,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+422366,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1331090,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1565952,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+353464,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+1243223,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+2066108,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+3077,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+117371,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1091817,566,North America,US,United States,AK,female,45-54,2025-09-30
+1418379,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+291151,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+785591,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1870095,38,Europe,FR,France,AL,male,35-44,2025-09-30
+625179,566,North America,US,United States,AK,female,25-34,2025-09-30
+1625201,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+886521,9,North America,CA,Canada,AB,female,65+,2025-09-30
+142856,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+310936,566,North America,US,United States,AK,female,35-44,2025-09-30
+2025074,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+527692,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1575955,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+2043411,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1924593,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1882347,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+279593,38,Europe,FR,France,AL,male,35-44,2025-09-30
+714955,566,North America,US,United States,AK,female,25-34,2025-09-30
+1803115,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1004822,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+1933596,38,Europe,FR,France,AL,male,55-64,2025-09-30
+567702,566,North America,US,United States,AK,male,25-34,2025-09-30
+596276,38,Europe,FR,France,AL,male,65+,2025-09-30
+1447197,38,Europe,FR,France,AL,female,65+,2025-09-30
+59076,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+1525084,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+504212,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1436933,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1891469,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1702580,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1814600,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+193831,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1420791,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1891658,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+338815,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+556032,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+406794,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+23623,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+815386,566,North America,US,United States,AK,female,65+,2025-09-30
+1782801,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1454184,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+428822,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+755096,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1481927,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+638279,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+58329,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1948891,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1069577,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+1458010,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1864687,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+341994,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1295383,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+998611,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+357430,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+800670,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+567026,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+2084335,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+1242844,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1319714,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1768970,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1722996,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1239017,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+523274,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1554864,38,Europe,FR,France,AL,male,35-44,2025-09-30
+2041036,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1414092,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+409403,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+552014,566,North America,US,United States,AK,female,18-24,2025-09-30
+453992,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+146619,38,Europe,FR,France,AL,female,65+,2025-09-30
+811633,38,Europe,FR,France,AL,male,25-34,2025-09-30
+512236,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1188863,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1512394,38,Europe,FR,France,AL,female,45-54,2025-09-30
+306317,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1652809,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+367610,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+623376,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+492116,38,Europe,FR,France,AL,female,25-34,2025-09-30
+2021696,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+1247899,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+693997,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+239560,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1334738,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+373834,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1946468,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1285362,38,Europe,FR,France,AL,female,35-44,2025-09-30
+841522,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+174347,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+752023,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+208109,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+4193,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1699394,38,Europe,FR,France,AL,female,55-64,2025-09-30
+775582,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+408113,566,North America,US,United States,AK,female,65+,2025-09-30
+1333923,38,Europe,FR,France,AL,female,65+,2025-09-30
+1912612,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+204047,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+689421,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+424163,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1910293,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+1185000,566,North America,US,United States,AK,male,35-44,2025-09-30
+959008,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1046358,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1479619,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+1893952,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+198670,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+654815,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1873939,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1298652,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+483582,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+271395,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1896424,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+303981,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+428175,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+900142,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1284008,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1843043,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+452560,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1389155,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1491832,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1222365,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+71099,38,Europe,FR,France,AL,male,18-24,2025-09-30
+469216,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+1251027,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+1847723,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+599762,38,Europe,FR,France,AL,male,25-34,2025-09-30
+516472,566,North America,US,United States,AK,female,25-34,2025-09-30
+1430608,38,Europe,FR,France,AL,female,18-24,2025-09-30
+660224,9,North America,CA,Canada,AB,female,65+,2025-09-30
+605228,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1370156,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+543845,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+402623,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+40544,566,North America,US,United States,AK,female,25-34,2025-09-30
+1066678,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+478300,38,Europe,FR,France,AL,male,65+,2025-09-30
+348224,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1822341,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+1378308,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+325800,38,Europe,FR,France,AL,female,65+,2025-09-30
+267291,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+2002916,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+189355,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1206457,38,Europe,FR,France,AL,female,55-64,2025-09-30
+43692,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+22643,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+1733797,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+824048,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+1511175,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+722542,65,Europe,GB,United Kingdom,Aberdeen,male,35-44,2025-09-30
+1732132,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+912828,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+14425,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+695691,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+225812,38,Europe,FR,France,AL,female,35-44,2025-09-30
+40649,9,North America,CA,Canada,AB,male,65+,2025-09-30
+459389,566,North America,US,United States,AK,male,65+,2025-09-30
+1115813,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1845088,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+906062,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1191246,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+241053,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+840730,566,North America,US,United States,AK,male,65+,2025-09-30
+687346,566,North America,US,United States,AK,male,25-34,2025-09-30
+1195735,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1836771,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1047509,566,North America,US,United States,AK,male,65+,2025-09-30
+1638823,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+537326,9,North America,CA,Canada,AB,female,65+,2025-09-30
+243050,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+763800,566,North America,US,United States,AK,male,45-54,2025-09-30
+1348510,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+480172,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+463798,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+952595,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+748979,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1155569,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1869112,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+927162,566,North America,US,United States,AK,female,18-24,2025-09-30
+2088129,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+450557,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+550922,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+342059,566,North America,US,United States,AK,male,45-54,2025-09-30
+868172,38,Europe,FR,France,AL,male,35-44,2025-09-30
+102628,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+121041,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+815635,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+465870,566,North America,US,United States,AK,male,65+,2025-09-30
+1434935,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+2084603,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1280121,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+254322,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1698609,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+620315,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+675558,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1846757,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+357321,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+225675,566,North America,US,United States,AK,male,65+,2025-09-30
+2043069,38,Europe,FR,France,AL,male,35-44,2025-09-30
+1091587,22,Europe,DE,Germany,BB,male,18-24,2025-09-30
+423791,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1768464,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+807443,38,Europe,FR,France,AL,female,65+,2025-09-30
+128062,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+2059379,38,Europe,FR,France,AL,male,45-54,2025-09-30
+389950,38,Europe,FR,France,AL,female,65+,2025-09-30
+857432,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+153115,566,North America,US,United States,AK,female,25-34,2025-09-30
+287770,566,North America,US,United States,AK,male,65+,2025-09-30
+1791141,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+1818317,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1750647,38,Europe,FR,France,AL,male,25-34,2025-09-30
+225489,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1714019,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1298226,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1999232,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+2002910,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+2018989,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1935259,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1319252,38,Europe,FR,France,AL,male,45-54,2025-09-30
+563222,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+190373,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1731181,38,Europe,FR,France,AL,female,35-44,2025-09-30
+1407708,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1116233,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1814135,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1881406,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1124767,9,North America,CA,Canada,AB,female,65+,2025-09-30
+1954000,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+259950,566,North America,US,United States,AK,female,45-54,2025-09-30
+1617652,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+900324,566,North America,US,United States,AK,male,65+,2025-09-30
+588473,38,Europe,FR,France,AL,male,65+,2025-09-30
+321816,554,Europe,NL,Netherlands,DR,female,45-54,2025-09-30
+313769,566,North America,US,United States,AK,female,35-44,2025-09-30
+1226839,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+99915,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+847331,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1963162,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+1005564,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1260128,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1457760,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1639694,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1134379,38,Europe,FR,France,AL,female,65+,2025-09-30
+287610,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1474612,38,Europe,FR,France,AL,female,55-64,2025-09-30
+2030029,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+285062,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1744983,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+1718602,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+466928,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1817706,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+1760055,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+2011360,9,North America,CA,Canada,AB,male,18-24,2025-09-30
+1615777,38,Europe,FR,France,AL,female,18-24,2025-09-30
+434641,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+409880,38,Europe,FR,France,AL,male,65+,2025-09-30
+1197328,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1785071,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+288144,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+468001,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+565390,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+578020,38,Europe,FR,France,AL,female,35-44,2025-09-30
+353637,566,North America,US,United States,AK,male,65+,2025-09-30
+1371828,38,Europe,FR,France,AL,female,55-64,2025-09-30
+2097890,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1502593,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1432281,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1962961,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+465932,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1587293,38,Europe,FR,France,AL,female,65+,2025-09-30
+1160012,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+337062,1,Australia,AU,Australia,ACT,male,55-64,2025-09-30
+2015810,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+1179941,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+1164574,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1699358,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+1550274,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1923147,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+481128,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+150084,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+659689,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+2028621,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1995375,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1096292,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1108211,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+2082841,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+689943,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+160280,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+480947,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1008296,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+857681,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+2057880,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1011062,566,North America,US,United States,AK,male,45-54,2025-09-30
+1307370,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+276489,566,North America,US,United States,AK,female,55-64,2025-09-30
+766636,65,Europe,GB,United Kingdom,Aberdeen,male,25-34,2025-09-30
+1824710,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1215953,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+735399,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+985317,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+1497992,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+635607,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1985168,9,North America,CA,Canada,AB,male,65+,2025-09-30
+387359,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+444766,566,North America,US,United States,AK,male,25-34,2025-09-30
+988713,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1911517,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+1004976,38,Europe,FR,France,AL,male,18-24,2025-09-30
+1351847,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+279752,452,Europe,IT,Italy,AG,female,45-54,2025-09-30
+1004056,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+483018,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+1050281,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+1678463,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+167220,38,Europe,FR,France,AL,male,65+,2025-09-30
+1160716,38,Europe,FR,France,AL,male,25-34,2025-09-30
+1679611,38,Europe,FR,France,AL,male,65+,2025-09-30
+2016744,9,North America,CA,Canada,AB,male,65+,2025-09-30
+715250,38,Europe,FR,France,AL,male,35-44,2025-09-30
+422415,38,Europe,FR,France,AL,male,45-54,2025-09-30
+1450596,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+383834,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+368973,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+207145,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+384857,566,North America,US,United States,AK,male,65+,2025-09-30
+911085,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+42205,566,North America,US,United States,AK,female,65+,2025-09-30
+906843,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+1207953,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1481606,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+287694,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+466721,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1056089,554,Europe,NL,Netherlands,DR,female,55-64,2025-09-30
+1058044,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+196678,566,North America,US,United States,AK,female,45-54,2025-09-30
+1214831,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+12558,38,Europe,FR,France,AL,male,65+,2025-09-30
+1740105,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1009513,38,Europe,FR,France,AL,female,65+,2025-09-30
+425447,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+1213717,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+2078837,9,North America,CA,Canada,AB,male,65+,2025-09-30
+560186,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+909493,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1365658,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+893242,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+1929413,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1920599,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+614541,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+658116,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+481251,554,Europe,NL,Netherlands,DR,male,45-54,2025-09-30
+1066452,566,North America,US,United States,AK,male,65+,2025-09-30
+1265125,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1671813,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+1006433,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1830452,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+129351,38,Europe,FR,France,AL,male,65+,2025-09-30
+1926763,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+330168,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+696479,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1851567,452,Europe,IT,Italy,AG,male,25-34,2025-09-30
+303332,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+258555,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+1654453,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+224874,566,North America,US,United States,AK,female,18-24,2025-09-30
+1907794,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+570010,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1144866,38,Europe,FR,France,AL,male,45-54,2025-09-30
+146230,566,North America,US,United States,AK,female,65+,2025-09-30
+1203607,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+718496,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+714813,22,Europe,DE,Germany,BB,male,45-54,2025-09-30
+1149974,9,North America,CA,Canada,AB,female,25-34,2025-09-30
+750427,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1559651,38,Europe,FR,France,AL,female,18-24,2025-09-30
+1647928,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1952900,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+66311,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+1577314,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+510027,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1801070,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+2057917,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1605901,38,Europe,FR,France,AL,female,18-24,2025-09-30
+293139,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+308256,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1223558,1,Australia,AU,Australia,ACT,female,45-54,2025-09-30
+1328530,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+1626781,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+1614996,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+1371335,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+130508,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+238573,38,Europe,FR,France,AL,male,65+,2025-09-30
+737524,9,North America,CA,Canada,AB,male,65+,2025-09-30
+894594,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+2097646,9,North America,CA,Canada,AB,male,65+,2025-09-30
+886293,1,Australia,AU,Australia,ACT,female,35-44,2025-09-30
+1017769,566,North America,US,United States,AK,male,25-34,2025-09-30
+2054434,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1605124,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+1307374,38,Europe,FR,France,AL,female,25-34,2025-09-30
+1196177,38,Europe,FR,France,AL,female,45-54,2025-09-30
+416075,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+373616,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+1209190,1,Australia,AU,Australia,ACT,male,25-34,2025-09-30
+1269725,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1804442,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+689595,22,Europe,DE,Germany,BB,female,55-64,2025-09-30
+2007799,38,Europe,FR,France,AL,female,18-24,2025-09-30
+566248,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+574935,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+1922345,9,North America,CA,Canada,AB,male,65+,2025-09-30
+591833,38,Europe,FR,France,AL,male,35-44,2025-09-30
+304244,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+2071492,9,North America,CA,Canada,AB,female,65+,2025-09-30
+951242,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1870404,38,Europe,FR,France,AL,female,45-54,2025-09-30
+1606131,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1746962,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+346084,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+432583,38,Europe,FR,France,AL,male,45-54,2025-09-30
+893620,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+228473,38,Europe,FR,France,AL,female,65+,2025-09-30
+1193668,9,North America,CA,Canada,AB,male,35-44,2025-09-30
+195636,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+148789,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+646301,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+1884430,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+18481,566,North America,US,United States,AK,male,65+,2025-09-30
+308067,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1276261,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1586341,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+88835,38,Europe,FR,France,AL,male,55-64,2025-09-30
+1372689,9,North America,CA,Canada,AB,female,65+,2025-09-30
+208732,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1079113,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+1085409,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+2036360,452,Europe,IT,Italy,AG,female,65+,2025-09-30
+1591698,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+1875217,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1537476,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+621979,566,North America,US,United States,AK,male,55-64,2025-09-30
+1301940,452,Europe,IT,Italy,AG,male,45-54,2025-09-30
+1646054,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+1388053,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+64839,452,Europe,IT,Italy,AG,male,18-24,2025-09-30
+1784733,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+953517,38,Europe,FR,France,AL,female,65+,2025-09-30
+955247,566,North America,US,United States,AK,male,18-24,2025-09-30
+106204,38,Europe,FR,France,AL,female,55-64,2025-09-30
+1000467,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+1764825,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+2001589,554,Europe,NL,Netherlands,DR,male,18-24,2025-09-30
+1161224,566,North America,US,United States,AK,female,55-64,2025-09-30
+895018,566,North America,US,United States,AK,female,65+,2025-09-30
+537197,566,North America,US,United States,AK,female,65+,2025-09-30
+1975977,38,Europe,FR,France,AL,male,45-54,2025-09-30
+2001268,9,North America,CA,Canada,AB,male,65+,2025-09-30
+505932,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+51309,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+362036,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+127689,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+1245343,554,Europe,NL,Netherlands,DR,female,25-34,2025-09-30
+962690,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+1864053,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1709964,452,Europe,IT,Italy,AG,male,65+,2025-09-30
+93957,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+745777,38,Europe,FR,France,AL,female,65+,2025-09-30
+264962,554,Europe,NL,Netherlands,DR,male,25-34,2025-09-30
+1756283,38,Europe,FR,France,AL,male,35-44,2025-09-30
+1112150,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+181775,554,Europe,NL,Netherlands,DR,female,35-44,2025-09-30
+1908461,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1468166,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+1036334,38,Europe,FR,France,AL,female,55-64,2025-09-30
+878596,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+701447,38,Europe,FR,France,AL,male,18-24,2025-09-30
+1945833,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+964774,566,North America,US,United States,AK,male,35-44,2025-09-30
+1570263,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1488400,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+164427,65,Europe,GB,United Kingdom,Aberdeen,male,65+,2025-09-30
+544744,452,Europe,IT,Italy,AG,female,55-64,2025-09-30
+6261,22,Europe,DE,Germany,BB,female,45-54,2025-09-30
+1493991,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1804909,22,Europe,DE,Germany,BB,male,55-64,2025-09-30
+1743726,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+964610,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+178991,9,North America,CA,Canada,AB,male,65+,2025-09-30
+2066670,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+825672,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+1142761,38,Europe,FR,France,AL,male,35-44,2025-09-30
+1125664,9,North America,CA,Canada,AB,female,18-24,2025-09-30
+2039895,22,Europe,DE,Germany,BB,male,25-34,2025-09-30
+40297,554,Europe,NL,Netherlands,DR,male,55-64,2025-09-30
+656711,9,North America,CA,Canada,AB,female,35-44,2025-09-30
+330704,1,Australia,AU,Australia,ACT,female,25-34,2025-09-30
+372155,65,Europe,GB,United Kingdom,Aberdeen,male,18-24,2025-09-30
+494610,9,North America,CA,Canada,AB,male,65+,2025-09-30
+1666808,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+193795,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+451177,65,Europe,GB,United Kingdom,Aberdeen,female,25-34,2025-09-30
+131217,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+1496327,65,Europe,GB,United Kingdom,Aberdeen,female,35-44,2025-09-30
+1757962,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+138475,9,North America,CA,Canada,AB,female,45-54,2025-09-30
+19714,38,Europe,FR,France,AL,male,18-24,2025-09-30
+1303274,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+1559224,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1419107,9,North America,CA,Canada,AB,female,55-64,2025-09-30
+1883247,65,Europe,GB,United Kingdom,Aberdeen,female,18-24,2025-09-30
+1597153,554,Europe,NL,Netherlands,DR,female,65+,2025-09-30
+251596,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+299793,452,Europe,IT,Italy,AG,male,55-64,2025-09-30
+79733,554,Europe,NL,Netherlands,DR,male,35-44,2025-09-30
+111430,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+2010981,452,Europe,IT,Italy,AG,female,35-44,2025-09-30
+867590,566,North America,US,United States,AK,female,45-54,2025-09-30
+16837,9,North America,CA,Canada,AB,female,65+,2025-09-30
+80383,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+701548,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+1189265,38,Europe,FR,France,AL,female,35-44,2025-09-30
+239750,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+869790,566,North America,US,United States,AK,male,35-44,2025-09-30
+243869,65,Europe,GB,United Kingdom,Aberdeen,female,45-54,2025-09-30
+394941,1,Australia,AU,Australia,ACT,female,55-64,2025-09-30
+1811881,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1571684,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+79496,65,Europe,GB,United Kingdom,Aberdeen,female,55-64,2025-09-30
+1254471,65,Europe,GB,United Kingdom,Aberdeen,male,55-64,2025-09-30
+723920,38,Europe,FR,France,AL,female,25-34,2025-09-30
+16108,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1524909,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+515262,452,Europe,IT,Italy,AG,male,35-44,2025-09-30
+464455,1,Australia,AU,Australia,ACT,male,35-44,2025-09-30
+14428,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1938773,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+178547,9,North America,CA,Canada,AB,female,65+,2025-09-30
+832858,22,Europe,DE,Germany,BB,male,35-44,2025-09-30
+1351496,9,North America,CA,Canada,AB,male,55-64,2025-09-30
+260524,1,Australia,AU,Australia,ACT,male,45-54,2025-09-30
+1338840,22,Europe,DE,Germany,BB,female,25-34,2025-09-30
+509501,65,Europe,GB,United Kingdom,Aberdeen,female,65+,2025-09-30
+1953995,9,North America,CA,Canada,AB,female,65+,2025-09-30
+500139,1,Australia,AU,Australia,ACT,male,65+,2025-09-30
+2055844,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+597365,452,Europe,IT,Italy,AG,female,25-34,2025-09-30
+212791,566,North America,US,United States,AK,female,65+,2025-09-30
+457821,9,North America,CA,Canada,AB,male,25-34,2025-09-30
+388231,38,Europe,FR,France,AL,female,65+,2025-09-30
+2005071,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1749790,22,Europe,DE,Germany,BB,male,65+,2025-09-30
+1184824,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+349383,1,Australia,AU,Australia,ACT,female,18-24,2025-09-30
+365666,65,Europe,GB,United Kingdom,Aberdeen,male,45-54,2025-09-30
+183666,38,Europe,FR,France,AL,female,18-24,2025-09-30
+67899,38,Europe,FR,France,AL,female,25-34,2025-09-30
+567939,9,North America,CA,Canada,AB,male,45-54,2025-09-30
+1669574,554,Europe,NL,Netherlands,DR,male,65+,2025-09-30
+148288,452,Europe,IT,Italy,AG,female,18-24,2025-09-30
+1499930,22,Europe,DE,Germany,BB,female,35-44,2025-09-30
+5078,22,Europe,DE,Germany,BB,female,65+,2025-09-30
+1147789,554,Europe,NL,Netherlands,DR,female,18-24,2025-09-30
+341565,566,North America,US,United States,AK,female,55-64,2025-09-30
+1606664,1,Australia,AU,Australia,ACT,female,65+,2025-09-30
+833050,566,North America,US,United States,AK,male,65+,2025-09-30

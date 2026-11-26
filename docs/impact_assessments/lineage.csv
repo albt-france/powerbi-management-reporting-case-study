@@ -1,0 +1,123 @@
+version,measure,table,depends_on,use,via,page,visual,visual_type,title
+v1,Budget Var %,Sales,,direct,,Page 1,budgetVar,card,Budget
+v1,Sales EUR,Sales,,direct,,Page 1,salesEur,card,
+v1,Sales EUR (old),Sales,,direct,,Page 2,salesEurOld,card,Sales EUR
+v1,Sales per Store,Sales,,direct,,Page 1,perStore,card,Avg
+v1,Sales per Store,Sales,,direct,,Page 2,countrySales,clusteredBarChart,Sales
+v1,Store Alert,Sales,,direct,,Page 2,stores,tableEx,
+v1,YoY %,Sales,,direct,,Page 1,chart1,clusteredColumnChart,Chart 1
+v1,YoY %,Sales,,direct,,Page 1,yoy,card,
+v1,Sales[SalesUSD],,,implicit (no measure),,Page 1,totalSales,card,
+v1,Sales[SalesUSD],,,implicit (no measure),,Page 2,matrix,pivotTable,
+v1,Sales[SalesUSD],,,implicit (no measure),,Page 2,stores,tableEx,
+v2,Average Order Value,_Measures,Orders; Sales USD,direct,,2 · Sales & margin,kpi3,card,Average order value
+v2,Budget B0 USD,_Measures,,direct,,4 · Budget vs actual,kpi0,card,Budget B0 2025
+v2,Budget B0 USD,_Measures,,direct,,4 · Budget vs actual,monthly,clusteredColumnChart,"Actual, budget B0 and re-forecast RF1 by month (USD)"
+v2,Budget B0 USD,_Measures,,indirect,Var vs B0 %,1 · Executive summary,kpi3,card,Actual vs budget B0
+v2,Budget B0 USD,_Measures,,indirect,Var vs B0 %,4 · Budget vs actual,kpi1,card,Actual vs B0
+v2,Budget B0 USD,_Measures,,indirect,Var vs B0 %,4 · Budget vs actual,varCountry,clusteredBarChart,Variance vs budget B0 by store country
+v2,Budget RF1 USD,_Measures,,direct,,4 · Budget vs actual,kpi2,card,Re-forecast RF1 (apart)
+v2,Budget RF1 USD,_Measures,,direct,,4 · Budget vs actual,monthly,clusteredColumnChart,"Actual, budget B0 and re-forecast RF1 by month (USD)"
+v2,Budget RF1 USD,_Measures,,indirect,Var vs RF1 %,4 · Budget vs actual,kpi3,card,Actual vs RF1 (not a target)
+v2,Checks Passed,_Measures,,direct,,6 · Data quality & definitions,kpi0,card,Checks passed
+v2,Checks Total,_Measures,,direct,,6 · Data quality & definitions,kpi1,card,Checks run
+v2,Comparable Sales,_Measures,Sales USD,direct,,3 · Stores (comparable scope),kpi1,card,Comparable sales 2025
+v2,Comparable Sales,_Measures,Sales USD,indirect,LFL Growth %,3 · Stores (comparable scope),kpi2,card,Like-for-like growth
+v2,Comparable Sales,_Measures,Sales USD,indirect,LFL Growth %,1 · Executive summary,kpi2,card,Like-for-like growth
+v2,Comparable Sales,_Measures,Sales USD,indirect,Sales per Comparable Store,3 · Stores (comparable scope),kpi3,card,Sales per comparable store
+v2,Comparable Sales PY,_Measures,Comparable Sales,indirect,LFL Growth %,3 · Stores (comparable scope),kpi2,card,Like-for-like growth
+v2,Comparable Sales PY,_Measures,Comparable Sales,indirect,LFL Growth %,1 · Executive summary,kpi2,card,Like-for-like growth
+v2,Comparable Stores,_Measures,,direct,,3 · Stores (comparable scope),kpi0,card,Comparable stores
+v2,Comparable Stores,_Measures,,indirect,Sales per Comparable Store,3 · Stores (comparable scope),kpi3,card,Sales per comparable store
+v2,Cost USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,category,tableEx,By category
+v2,Cost USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,kpi1,card,Mgmt margin 2025
+v2,Cost USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Cost USD,_Measures,,indirect,Gross Margin %,2 · Sales & margin,category,tableEx,By category
+v2,Cost USD,_Measures,,indirect,Gross Margin %,2 · Sales & margin,kpi0,card,Product gross margin
+v2,Cost USD,_Measures,,indirect,Mgmt Gross Margin % PY,2 · Sales & margin,kpi2,card,Mgmt margin 2024
+v2,Cost USD,_Measures,,indirect,Mgmt Gross Margin % PY,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Eurostat Index,_Measures,,direct,,1 · Executive summary,benchmark,lineChart,"External benchmark · PUBLIC DATA · Eurostat ICT retail volume, 2021 = 100"
+v2,FX Rule Impact %,_Measures,Sales EUR (Contoso rates); Sales EUR (ECB),direct,,5 · FX impact,byCountryFx,clusteredBarChart,Impact by store country
+v2,FX Rule Impact %,_Measures,Sales EUR (Contoso rates); Sales EUR (ECB),direct,,5 · FX impact,byMonth,clusteredColumnChart,Impact by month (ECB vs former rule)
+v2,FX Rule Impact %,_Measures,Sales EUR (Contoso rates); Sales EUR (ECB),direct,,5 · FX impact,kpi2,card,Impact of the change
+v2,Freight & Duty USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,category,tableEx,By category
+v2,Freight & Duty USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,kpi1,card,Mgmt margin 2025
+v2,Freight & Duty USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Freight & Duty USD,_Measures,,indirect,Mgmt Gross Margin % PY,2 · Sales & margin,kpi2,card,Mgmt margin 2024
+v2,Freight & Duty USD,_Measures,,indirect,Mgmt Gross Margin % PY,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Gross Margin %,_Measures,Gross Margin USD; Sales USD,direct,,2 · Sales & margin,category,tableEx,By category
+v2,Gross Margin %,_Measures,Gross Margin USD; Sales USD,direct,,2 · Sales & margin,kpi0,card,Product gross margin
+v2,Gross Margin USD,_Measures,Cost USD; Sales USD,indirect,Gross Margin %,2 · Sales & margin,category,tableEx,By category
+v2,Gross Margin USD,_Measures,Cost USD; Sales USD,indirect,Gross Margin %,2 · Sales & margin,kpi0,card,Product gross margin
+v2,LFL Growth %,_Measures,Comparable Sales; Comparable Sales PY,direct,,3 · Stores (comparable scope),kpi2,card,Like-for-like growth
+v2,LFL Growth %,_Measures,Comparable Sales; Comparable Sales PY,direct,,1 · Executive summary,kpi2,card,Like-for-like growth
+v2,Mgmt Gross Margin %,_Measures,Cost USD; Freight & Duty USD; Sales USD,direct,,2 · Sales & margin,category,tableEx,By category
+v2,Mgmt Gross Margin %,_Measures,Cost USD; Freight & Duty USD; Sales USD,direct,,2 · Sales & margin,kpi1,card,Mgmt margin 2025
+v2,Mgmt Gross Margin %,_Measures,Cost USD; Freight & Duty USD; Sales USD,direct,,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Mgmt Gross Margin %,_Measures,Cost USD; Freight & Duty USD; Sales USD,indirect,Mgmt Gross Margin % PY,2 · Sales & margin,kpi2,card,Mgmt margin 2024
+v2,Mgmt Gross Margin %,_Measures,Cost USD; Freight & Duty USD; Sales USD,indirect,Mgmt Gross Margin % PY,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Mgmt Gross Margin % PY,_Measures,Mgmt Gross Margin %,direct,,2 · Sales & margin,kpi2,card,Mgmt margin 2024
+v2,Mgmt Gross Margin % PY,_Measures,Mgmt Gross Margin %,direct,,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Orders,_Measures,,indirect,Average Order Value,2 · Sales & margin,kpi3,card,Average order value
+v2,Sales EUR (Contoso rates),_Measures,Sales USD,direct,,5 · FX impact,kpi1,card,"Net sales 2025, EUR (former rule)"
+v2,Sales EUR (Contoso rates),_Measures,Sales USD,indirect,FX Rule Impact %,5 · FX impact,byCountryFx,clusteredBarChart,Impact by store country
+v2,Sales EUR (Contoso rates),_Measures,Sales USD,indirect,FX Rule Impact %,5 · FX impact,byMonth,clusteredColumnChart,Impact by month (ECB vs former rule)
+v2,Sales EUR (Contoso rates),_Measures,Sales USD,indirect,FX Rule Impact %,5 · FX impact,kpi2,card,Impact of the change
+v2,Sales EUR (ECB),_Measures,Sales USD,direct,,5 · FX impact,kpi0,card,"Net sales 2025, EUR (ECB)"
+v2,Sales EUR (ECB),_Measures,Sales USD,indirect,FX Rule Impact %,5 · FX impact,byCountryFx,clusteredBarChart,Impact by store country
+v2,Sales EUR (ECB),_Measures,Sales USD,indirect,FX Rule Impact %,5 · FX impact,byMonth,clusteredColumnChart,Impact by month (ECB vs former rule)
+v2,Sales EUR (ECB),_Measures,Sales USD,indirect,FX Rule Impact %,5 · FX impact,kpi2,card,Impact of the change
+v2,Sales PY,_Measures,Sales USD,direct,,1 · Executive summary,trend,lineChart,"Net sales by month, 2025 vs 2024 (USD)"
+v2,Sales PY,_Measures,Sales USD,indirect,Sales YoY %,3 · Stores (comparable scope),stores,tableEx,Stores: scope and alerts (alerts only inside the comparable scope)
+v2,Sales PY,_Measures,Sales USD,indirect,Sales YoY %,1 · Executive summary,byCountry,clusteredBarChart,YoY % by store country (Online = web channel)
+v2,Sales PY,_Measures,Sales USD,indirect,Sales YoY %,1 · Executive summary,kpi1,card,YoY (same days)
+v2,Sales PY,_Measures,Sales USD,indirect,Sales YoY %,2 · Sales & margin,category,tableEx,By category
+v2,Sales PY,_Measures,Sales USD,indirect,Store Alert,3 · Stores (comparable scope),stores,tableEx,Stores: scope and alerts (alerts only inside the comparable scope)
+v2,Sales PY YTD,_Measures,Sales YTD,unused,,,,,
+v2,Sales USD,_Measures,,direct,,3 · Stores (comparable scope),stores,tableEx,Stores: scope and alerts (alerts only inside the comparable scope)
+v2,Sales USD,_Measures,,direct,,1 · Executive summary,kpi0,card,Net sales 2025
+v2,Sales USD,_Measures,,direct,,1 · Executive summary,trend,lineChart,"Net sales by month, 2025 vs 2024 (USD)"
+v2,Sales USD,_Measures,,direct,,2 · Sales & margin,category,tableEx,By category
+v2,Sales USD,_Measures,,direct,,4 · Budget vs actual,monthly,clusteredColumnChart,"Actual, budget B0 and re-forecast RF1 by month (USD)"
+v2,Sales USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,category,tableEx,By category
+v2,Sales USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,kpi1,card,Mgmt margin 2025
+v2,Sales USD,_Measures,,indirect,Mgmt Gross Margin %,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Sales USD,_Measures,,indirect,Sales EUR (ECB),5 · FX impact,kpi0,card,"Net sales 2025, EUR (ECB)"
+v2,Sales USD,_Measures,,indirect,Sales YoY %,3 · Stores (comparable scope),stores,tableEx,Stores: scope and alerts (alerts only inside the comparable scope)
+v2,Sales USD,_Measures,,indirect,Sales YoY %,1 · Executive summary,byCountry,clusteredBarChart,YoY % by store country (Online = web channel)
+v2,Sales USD,_Measures,,indirect,Sales YoY %,1 · Executive summary,kpi1,card,YoY (same days)
+v2,Sales USD,_Measures,,indirect,Sales YoY %,2 · Sales & margin,category,tableEx,By category
+v2,Sales USD,_Measures,,indirect,Average Order Value,2 · Sales & margin,kpi3,card,Average order value
+v2,Sales USD,_Measures,,indirect,Gross Margin %,2 · Sales & margin,category,tableEx,By category
+v2,Sales USD,_Measures,,indirect,Gross Margin %,2 · Sales & margin,kpi0,card,Product gross margin
+v2,Sales USD,_Measures,,indirect,Comparable Sales,3 · Stores (comparable scope),kpi1,card,Comparable sales 2025
+v2,Sales USD,_Measures,,indirect,Sales PY,1 · Executive summary,trend,lineChart,"Net sales by month, 2025 vs 2024 (USD)"
+v2,Sales USD,_Measures,,indirect,Sales EUR (Contoso rates),5 · FX impact,kpi1,card,"Net sales 2025, EUR (former rule)"
+v2,Sales USD,_Measures,,indirect,Var vs B0 %,1 · Executive summary,kpi3,card,Actual vs budget B0
+v2,Sales USD,_Measures,,indirect,Var vs B0 %,4 · Budget vs actual,kpi1,card,Actual vs B0
+v2,Sales USD,_Measures,,indirect,Var vs B0 %,4 · Budget vs actual,varCountry,clusteredBarChart,Variance vs budget B0 by store country
+v2,Sales USD,_Measures,,indirect,LFL Growth %,3 · Stores (comparable scope),kpi2,card,Like-for-like growth
+v2,Sales USD,_Measures,,indirect,LFL Growth %,1 · Executive summary,kpi2,card,Like-for-like growth
+v2,Sales USD,_Measures,,indirect,Var vs RF1 %,4 · Budget vs actual,kpi3,card,Actual vs RF1 (not a target)
+v2,Sales USD,_Measures,,indirect,Sales per Comparable Store,3 · Stores (comparable scope),kpi3,card,Sales per comparable store
+v2,Sales USD,_Measures,,indirect,Sales per Working Day,3 · Stores (comparable scope),perWD,clusteredBarChart,"Store sales per working day, 2025 (USD)"
+v2,Sales USD,_Measures,,indirect,FX Rule Impact %,5 · FX impact,byCountryFx,clusteredBarChart,Impact by store country
+v2,Sales USD,_Measures,,indirect,FX Rule Impact %,5 · FX impact,byMonth,clusteredColumnChart,Impact by month (ECB vs former rule)
+v2,Sales USD,_Measures,,indirect,FX Rule Impact %,5 · FX impact,kpi2,card,Impact of the change
+v2,Sales USD,_Measures,,indirect,Mgmt Gross Margin % PY,2 · Sales & margin,kpi2,card,Mgmt margin 2024
+v2,Sales USD,_Measures,,indirect,Mgmt Gross Margin % PY,2 · Sales & margin,simpson,clusteredBarChart,"Management gross margin % by store country, 2025 vs 2024"
+v2,Sales USD,_Measures,,indirect,Store Alert,3 · Stores (comparable scope),stores,tableEx,Stores: scope and alerts (alerts only inside the comparable scope)
+v2,Sales YTD,_Measures,Sales USD,unused,,,,,
+v2,Sales YoY %,_Measures,Sales PY; Sales USD,direct,,3 · Stores (comparable scope),stores,tableEx,Stores: scope and alerts (alerts only inside the comparable scope)
+v2,Sales YoY %,_Measures,Sales PY; Sales USD,direct,,1 · Executive summary,byCountry,clusteredBarChart,YoY % by store country (Online = web channel)
+v2,Sales YoY %,_Measures,Sales PY; Sales USD,direct,,1 · Executive summary,kpi1,card,YoY (same days)
+v2,Sales YoY %,_Measures,Sales PY; Sales USD,direct,,2 · Sales & margin,category,tableEx,By category
+v2,Sales YoY %,_Measures,Sales PY; Sales USD,indirect,Store Alert,3 · Stores (comparable scope),stores,tableEx,Stores: scope and alerts (alerts only inside the comparable scope)
+v2,Sales per Comparable Store,_Measures,Comparable Sales; Comparable Stores,direct,,3 · Stores (comparable scope),kpi3,card,Sales per comparable store
+v2,Sales per Working Day,_Measures,Sales USD; Working Days,direct,,3 · Stores (comparable scope),perWD,clusteredBarChart,"Store sales per working day, 2025 (USD)"
+v2,Store Alert,_Measures,Sales YoY %,direct,,3 · Stores (comparable scope),stores,tableEx,Stores: scope and alerts (alerts only inside the comparable scope)
+v2,Var vs B0 %,_Measures,Budget B0 USD; Sales USD,direct,,1 · Executive summary,kpi3,card,Actual vs budget B0
+v2,Var vs B0 %,_Measures,Budget B0 USD; Sales USD,direct,,4 · Budget vs actual,kpi1,card,Actual vs B0
+v2,Var vs B0 %,_Measures,Budget B0 USD; Sales USD,direct,,4 · Budget vs actual,varCountry,clusteredBarChart,Variance vs budget B0 by store country
+v2,Var vs RF1 %,_Measures,Budget RF1 USD; Sales USD,direct,,4 · Budget vs actual,kpi3,card,Actual vs RF1 (not a target)
+v2,Working Days,_Measures,,indirect,Sales per Working Day,3 · Stores (comparable scope),perWD,clusteredBarChart,"Store sales per working day, 2025 (USD)"

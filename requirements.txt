@@ -1,0 +1,12 @@
+duckdb>=1.1
+pandas>=2.0
+numpy>=1.24
+pyarrow>=14
+plotly>=5.18
+pypdf>=4.0
+matplotlib>=3.7
+requests>=2.31
+nbformat
+nbconvert
+ipykernel
+# also needed: 7-Zip (C:\Program Files\7-Zip\7z.exe), Microsoft Edge (PDF), Power BI Desktop (to open the .pbip)

@@ -1,0 +1,85 @@
+kpi_id,kpi,scope,value,unit
+SALES,Net sales 2025,US,55776825.81950104,USD
+SALES,Net sales 2025,Online,165991359.23067755,USD
+SALES,Net sales 2025,CA,18548307.439160164,USD
+SALES,Net sales 2025,GB,11117570.008420048,USD
+SALES,Net sales 2025,DE,19237041.300360173,USD
+SALES,Net sales 2025,AU,10673119.223580014,USD
+SALES,Net sales 2025,FR,5212509.756599987,USD
+SALES,Net sales 2025,IT,3125696.0270999963,USD
+SALES,Net sales 2025,NL,8267960.85353999,USD
+SALES,Net sales 2025,Total,297950389.6589299,USD
+SALES_PY,Net sales 2024 (prior year),FR,4840513.0029999865,USD
+SALES_PY,Net sales 2024 (prior year),IT,2465535.3838999984,USD
+SALES_PY,Net sales 2024 (prior year),NL,6800547.722039986,USD
+SALES_PY,Net sales 2024 (prior year),US,62073252.21470102,USD
+SALES_PY,Net sales 2024 (prior year),DE,16331657.346580097,USD
+SALES_PY,Net sales 2024 (prior year),AU,9277029.272240022,USD
+SALES_PY,Net sales 2024 (prior year),Total,325037485.19558406,USD
+SALES_PY,Net sales 2024 (prior year),CA,15267891.619400049,USD
+SALES_PY,Net sales 2024 (prior year),GB,10358648.009820044,USD
+SALES_PY,Net sales 2024 (prior year),Online,197622410.62391567,USD
+YOY,Net sales YoY % 2025,FR,0.07685068780301796,%
+YOY,Net sales YoY % 2025,IT,0.26775549339541493,%
+YOY,Net sales YoY % 2025,NL,0.21577866834817505,%
+YOY,Net sales YoY % 2025,US,-0.10143541977503756,%
+YOY,Net sales YoY % 2025,DE,0.17789890469312786,%
+YOY,Net sales YoY % 2025,AU,0.1504889022520992,%
+YOY,Net sales YoY % 2025,Online,-0.16005801818414933,%
+YOY,Net sales YoY % 2025,Total,-0.08333529752839164,%
+YOY,Net sales YoY % 2025,CA,0.21485715916347448,%
+YOY,Net sales YoY % 2025,GB,0.07326458026960103,%
+GM_PCT,Product gross margin % 2025,US,0.5598981743880918,%
+GM_PCT,Product gross margin % 2025,NL,0.5607616999728409,%
+GM_PCT,Product gross margin % 2025,FR,0.560081147647437,%
+GM_PCT,Product gross margin % 2025,IT,0.5594338643103296,%
+GM_PCT,Product gross margin % 2025,Total,0.5603541458363115,%
+GM_PCT,Product gross margin % 2025,CA,0.5605510930452251,%
+GM_PCT,Product gross margin % 2025,GB,0.5596291360169476,%
+GM_PCT,Product gross margin % 2025,Online,0.5605627407470621,%
+GM_PCT,Product gross margin % 2025,DE,0.5608433460169433,%
+GM_PCT,Product gross margin % 2025,AU,0.5591112212441279,%
+MGM_PCT,Management gross margin % 2025,US,0.5174981743880924,%
+MGM_PCT,Management gross margin % 2025,FR,0.4963811476474369,%
+MGM_PCT,Management gross margin % 2025,IT,0.4847338643103295,%
+MGM_PCT,Management gross margin % 2025,DE,0.508243346016944,%
+MGM_PCT,Management gross margin % 2025,AU,0.47521122124412807,%
+MGM_PCT,Management gross margin % 2025,Total,0.45111505288329856,%
+MGM_PCT,Management gross margin % 2025,CA,0.5000510930452255,%
+MGM_PCT,Management gross margin % 2025,GB,0.5071291360169478,%
+MGM_PCT,Management gross margin % 2025,Online,0.4065627407470621,%
+MGM_PCT,Management gross margin % 2025,NL,0.5073616999728408,%
+MGM_PCT_PY,Management gross margin % 2024,FR,0.49841795308157144,%
+MGM_PCT_PY,Management gross margin % 2024,IT,0.4867271120355059,%
+MGM_PCT_PY,Management gross margin % 2024,US,0.5194941818833211,%
+MGM_PCT_PY,Management gross margin % 2024,DE,0.510270986734617,%
+MGM_PCT_PY,Management gross margin % 2024,AU,0.4771777010241054,%
+MGM_PCT_PY,Management gross margin % 2024,Total,0.44845782958162916,%
+MGM_PCT_PY,Management gross margin % 2024,CA,0.5020636099155951,%
+MGM_PCT_PY,Management gross margin % 2024,GB,0.5091337126552924,%
+MGM_PCT_PY,Management gross margin % 2024,Online,0.4085682616936839,%
+MGM_PCT_PY,Management gross margin % 2024,NL,0.5094109353443063,%
+ORDERS,Orders 2025,Total,160719.0,count
+AOV,Average order value 2025,Total,1853.859155786994,USD
+COMP_STORES,Comparable stores,Total,56.0,count
+LFL,Like-for-like sales growth 2025,Total,0.04735932735745174,%
+SALES_PER_STORE,Sales per comparable store 2025,Total,2345997.323831775,USD
+SALES_PER_STORE_V1,"v1 sales per store 2025 (all 73 physical stores, closed included)",Total,1807657.9510720414,USD
+STORES_V1,Physical stores in the store master,Total,73.0,count
+BUDGET_B0,"Budget 2025, B0 (frozen 2024-12-15)",Total,348240486.0,USD
+VAR_B0,Actual vs budget B0 %,Total,-0.1444119749507532,%
+BUDGET_RF1,"Re-forecast 2025, RF1 (2025-07-15)",Total,273542384.0,USD
+VAR_RF1,Actual vs re-forecast RF1 %,Total,0.08922933734075333,%
+SALES_PER_WD,Store sales per working day 2025,US,223107.3032780044,USD
+SALES_PER_WD,Store sales per working day 2025,FR,20766.971141832626,USD
+SALES_PER_WD,Store sales per working day 2025,NL,32679.687168142245,USD
+SALES_PER_WD,Store sales per working day 2025,DE,76337.46547761965,USD
+SALES_PER_WD,Store sales per working day 2025,AU,42020.154423543354,USD
+SALES_PER_WD,Store sales per working day 2025,CA,73313.46813897295,USD
+SALES_PER_WD,Store sales per working day 2025,GB,43428.007845390755,USD
+SALES_PER_WD,Store sales per working day 2025,IT,12452.972219521907,USD
+SALES_EUR_ECB,"Net sales 2025 in EUR, ECB monthly rates",Total,264706191.5724094,EUR
+SALES_EUR_CONTOSO,"Net sales 2025 in EUR, Contoso synthetic rates (v1)",Total,277323810.49018514,EUR
+FX_IMPACT,Impact of the ECB rule on 2025 EUR sales %,Total,-0.04549778432466156,%
+YOY_NOV18_V2,"Nov 2025 MTD YoY at 18 Nov, same days (v2)",Total,0.020868218804857674,%
+YOY_NOV18_V1,"Nov 2025 MTD YoY at 18 Nov, full prior month (v1)",Total,-0.4105505550951334,%

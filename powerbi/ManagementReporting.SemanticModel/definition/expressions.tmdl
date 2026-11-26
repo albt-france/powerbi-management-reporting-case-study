@@ -1,0 +1,4 @@
+expression DataFolder = "C:\case-study-powerbi-reporting\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: b38604ef-39f2-591a-b548-b60f8454ae54
+
+	annotation PBI_ResultType = Text

@@ -1,0 +1,58 @@
+table Budget
+	lineageTag: 02267ca2-6415-5226-b222-557282264612
+	isHidden
+
+	column Version
+		dataType: string
+		summarizeBy: none
+		lineageTag: 9ec98d61-acd9-55ba-9582-d5977a88ade9
+		sourceColumn: Version
+
+	column VersionDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 37983af9-e0f3-5046-b1fc-da7b51eb8783
+		sourceColumn: VersionDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: d5ffa58b-ad2e-51a5-b637-64d0f143547e
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Country
+		dataType: string
+		summarizeBy: none
+		lineageTag: bb4b8b2e-8a45-51e2-87b8-55e0633698ef
+		sourceColumn: Country
+
+	column Category
+		dataType: string
+		summarizeBy: none
+		lineageTag: de0b4462-63d0-5069-9660-58dfb04b20be
+		sourceColumn: Category
+
+	column BudgetUSD
+		dataType: double
+		formatString: $#,0
+		summarizeBy: none
+		lineageTag: c548c3bb-1407-51b8-9b6a-432bf453c45a
+		sourceColumn: BudgetUSD
+
+
+	partition Budget = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\Budget.parquet")),
+					Kept = Table.SelectColumns(Source, {"Version", "VersionDate", "MonthStart", "Country", "Category", "BudgetUSD"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"Version", type text}, {"VersionDate", type date}, {"MonthStart", type date}, {"Country", type text}, {"Category", type text}, {"BudgetUSD", type number}})
+				in
+					Typed
+

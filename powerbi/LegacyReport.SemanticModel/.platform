@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "LegacyReport"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6b0c3627-a49e-526c-ae93-16b1da84bf9d"
+  }
+}

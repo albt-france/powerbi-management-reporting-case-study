@@ -1,0 +1,67 @@
+// dax_validation.dax : run in Power BI Desktop > DAX query view, on powerbi/ManagementReporting.pbip after a refresh.
+// Each column name is the kpi_id of data/output/reference_values.csv (SQL reference, computed without Power BI).
+// Paste the results into docs/validation_report.md (column "Power BI"). Tolerance: 0.01 USD / EUR, 0.0001 for ratios.
+
+// 1. Totals, year 2025
+EVALUATE
+CALCULATETABLE (
+    ROW (
+        "SALES", [Sales USD],
+        "SALES_PY", [Sales PY],
+        "YOY", [Sales YoY %],
+        "GM_PCT", [Gross Margin %],
+        "MGM_PCT", [Mgmt Gross Margin %],
+        "MGM_PCT_PY", [Mgmt Gross Margin % PY],
+        "ORDERS", [Orders],
+        "AOV", [Average Order Value],
+        "COMP_STORES", [Comparable Stores],
+        "LFL", [LFL Growth %],
+        "SALES_PER_STORE", [Sales per Comparable Store],
+        "BUDGET_B0", [Budget B0 USD],
+        "VAR_B0", [Var vs B0 %],
+        "BUDGET_RF1", [Budget RF1 USD],
+        "VAR_RF1", [Var vs RF1 %],
+        "SALES_EUR_ECB", [Sales EUR (ECB)],
+        "SALES_EUR_CONTOSO", [Sales EUR (Contoso rates)],
+        "FX_IMPACT", [FX Rule Impact %]
+    ),
+    'Date'[Year] = 2025
+)
+
+// 2. By store country, year 2025 (scope = Country in reference_values.csv)
+EVALUATE
+SUMMARIZECOLUMNS (
+    Store[Country],
+    TREATAS ( { 2025 }, 'Date'[Year] ),
+    "SALES", [Sales USD],
+    "SALES_PY", [Sales PY],
+    "YOY", [Sales YoY %],
+    "GM_PCT", [Gross Margin %],
+    "MGM_PCT", [Mgmt Gross Margin %],
+    "MGM_PCT_PY", [Mgmt Gross Margin % PY],
+    "SALES_PER_WD", [Sales per Working Day]
+)
+ORDER BY Store[Country]
+
+// 3. E1: the pack as refreshed on 18 Nov 2025 -> November month-to-date YoY on the same days (YOY_NOV18_V2)
+EVALUATE
+CALCULATETABLE (
+    ROW ( "YOY_NOV18_V2", [Sales YoY %], "SALES_MTD", [Sales USD], "SALES_PY_SAME_DAYS", [Sales PY] ),
+    DATESBETWEEN ( 'Date'[Date], DATE ( 2025, 11, 1 ), DATE ( 2025, 11, 18 ) )
+)
+
+// 4. E7: rows by customer country add up to the total in v2 (difference must be 0)
+EVALUATE
+VAR rows_sum = SUMX ( VALUES ( Customer[Country] ), CALCULATE ( [Sales USD], 'Date'[Year] = 2025 ) )
+VAR total = CALCULATE ( [Sales USD], 'Date'[Year] = 2025 )
+RETURN ROW ( "ROWS_MINUS_TOTAL", rows_sum - total )
+
+// 5. F1: no comparable store raises an alert, S023 is explained by its close date
+EVALUATE
+CALCULATETABLE (
+    FILTER (
+        ADDCOLUMNS ( VALUES ( Store[StoreCode] ), "ALERT", [Store Alert], "SCOPE", CALCULATE ( MAX ( Store[Scope Note] ) ) ),
+        NOT ISBLANK ( [Store Alert] ) || Store[StoreCode] = "S023"
+    ),
+    DATESBETWEEN ( 'Date'[Date], DATE ( 2025, 10, 1 ), DATE ( 2025, 12, 31 ) )
+)

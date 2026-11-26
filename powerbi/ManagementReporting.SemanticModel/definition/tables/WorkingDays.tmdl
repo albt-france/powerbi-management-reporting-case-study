@@ -1,0 +1,36 @@
+table WorkingDays
+	lineageTag: 92bf8282-9957-56ef-b926-852e31ac3a79
+	isHidden
+
+	column Country
+		dataType: string
+		summarizeBy: none
+		lineageTag: d7aae578-9ed0-548a-8f31-5c73f6070f5e
+		sourceColumn: Country
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: ad3099cd-dd1f-5722-aff8-3fe1cf68399a
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column WorkingDays
+		dataType: int64
+		summarizeBy: none
+		lineageTag: bd1ce2ca-237e-5c50-a6f6-2e53c1f05bb0
+		sourceColumn: WorkingDays
+
+
+	partition WorkingDays = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\WorkingDays.parquet")),
+					Kept = Table.SelectColumns(Source, {"Country", "MonthStart", "WorkingDays"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"Country", type text}, {"MonthStart", type date}, {"WorkingDays", Int64.Type}})
+				in
+					Typed
+

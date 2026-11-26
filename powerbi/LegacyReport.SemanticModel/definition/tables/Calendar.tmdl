@@ -1,0 +1,36 @@
+table Calendar
+	lineageTag: c21a5d64-2c21-5ccc-a045-d47d1e7b0f27
+
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: f30757b3-72e8-5d6b-81a3-8a18d310f082
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		summarizeBy: sum
+		lineageTag: db1fe72b-c1fe-5006-8d9a-f77f2d95f2db
+		sourceColumn: Year
+
+	column Month
+		dataType: string
+		summarizeBy: none
+		lineageTag: 1df56dcb-ffe0-5d9f-b80a-5a02287073f6
+		sourceColumn: Month
+
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+					Dates = List.Dates(#date(2024, 1, 1), 731, #duration(1, 0, 0, 0)),
+					T = Table.FromList(Dates, Splitter.SplitByNothing(), type table [Date = date]),
+					Y = Table.AddColumn(T, "Year", each Date.Year([Date]), Int64.Type),
+					Mo = Table.AddColumn(Y, "Month", each Date.ToText([Date], "MMMM", "en-US"), type text)
+				in
+					Mo
+

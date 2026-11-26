@@ -1,0 +1,101 @@
+table Date
+	lineageTag: 520d987a-202e-55f9-96da-eec97d0af19d
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 18a475b4-f489-5f17-b804-1a1506a38c03
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		lineageTag: 91795ae9-cea1-5e47-8b82-769e914b5e00
+		sourceColumn: Year
+
+	column MonthNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 9f9f5478-1b4c-5a3a-8c36-9f26afa0006a
+		sourceColumn: MonthNumber
+
+	column MonthShort
+		dataType: string
+		summarizeBy: none
+		lineageTag: 10f8457b-0082-5366-8828-078dbcc48965
+		sourceColumn: MonthShort
+		sortByColumn: MonthNumber
+
+	column YearMonth
+		dataType: string
+		summarizeBy: none
+		lineageTag: 6e14d1a0-76c6-5e60-811f-b2e154d90453
+		sourceColumn: YearMonth
+		sortByColumn: YearMonthNumber
+
+	column YearMonthNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 0571e7e0-1636-5e68-a7cc-53e641f6a1fa
+		sourceColumn: YearMonthNumber
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: ab470b4a-e6e1-57fa-9c20-96e822c37b0a
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Quarter
+		dataType: string
+		summarizeBy: none
+		lineageTag: a0ee17ed-4d64-5ae2-9b94-1174f39152e1
+		sourceColumn: Quarter
+
+	column Weekday
+		dataType: string
+		summarizeBy: none
+		lineageTag: c4452eb1-a044-5930-be99-be39ff2a4bdd
+		sourceColumn: Weekday
+		sortByColumn: DayofWeekNumber
+
+	column DayofWeekNumber
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: ce6f8ad3-6b88-5307-95bf-181c1b7ccb58
+		sourceColumn: DayofWeekNumber
+
+	column WorkingDay
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 753bd8bc-c720-5091-b0aa-8af56718b312
+		sourceColumn: WorkingDay
+
+	column DateWithSales = 'Date'[Date] <= MAX ( Sales[OrderDate] )
+		dataType: boolean
+		isHidden
+		summarizeBy: none
+		lineageTag: 93faf5e5-e583-5082-9f99-318e62b39003
+
+
+	partition Date = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\Date.parquet")),
+					Kept = Table.SelectColumns(Source, {"Date", "Year", "MonthNumber", "MonthShort", "YearMonth", "YearMonthNumber", "MonthStart", "Quarter", "Weekday", "DayofWeekNumber", "WorkingDay"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"Date", type date}, {"Year", Int64.Type}, {"MonthNumber", Int64.Type}, {"MonthShort", type text}, {"YearMonth", type text}, {"YearMonthNumber", Int64.Type}, {"MonthStart", type date}, {"Quarter", type text}, {"Weekday", type text}, {"DayofWeekNumber", Int64.Type}, {"WorkingDay", Int64.Type}})
+				in
+					Typed
+

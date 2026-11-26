@@ -1,0 +1,82 @@
+table Store
+	lineageTag: 2c0b9d4f-6b19-5657-bf99-69b5e01ed1d5
+
+	column StoreKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 4b1df5aa-d606-520a-b19c-8a082c42eab0
+		sourceColumn: StoreKey
+
+	column StoreCode
+		dataType: string
+		summarizeBy: none
+		lineageTag: 0e38b38a-8ff7-5f7f-8c03-1ac30a66174f
+		sourceColumn: StoreCode
+
+	column Country
+		dataType: string
+		summarizeBy: none
+		lineageTag: c204bcf2-a7c4-5226-b6c5-088b3b804c36
+		sourceColumn: Country
+
+	column CountryName
+		dataType: string
+		summarizeBy: none
+		lineageTag: 251c5775-9512-5682-924c-5a1363bea7df
+		sourceColumn: CountryName
+
+	column State
+		dataType: string
+		summarizeBy: none
+		lineageTag: 624e9bd7-b66d-58d8-8307-06dc5749eb77
+		sourceColumn: State
+
+	column OpenDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: fea57f40-8f84-5011-9a30-197920ca9c3a
+		sourceColumn: OpenDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CloseDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 75c5f985-56c9-58d7-b06f-a9cdea2cf761
+		sourceColumn: CloseDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Status
+		dataType: string
+		summarizeBy: none
+		lineageTag: f7756271-efc7-5355-a31e-68567c27646e
+		sourceColumn: Status
+
+	column SquareMeters
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		lineageTag: ae029231-fb8d-5fa0-abad-078e141b6483
+		sourceColumn: SquareMeters
+
+	column IsOnline
+		dataType: boolean
+		summarizeBy: none
+		lineageTag: ee270ecc-a775-5700-9ec8-db0512376988
+		sourceColumn: IsOnline
+
+
+	partition Store = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\Store.parquet")),
+					Kept = Table.SelectColumns(Source, {"StoreKey", "StoreCode", "Country", "CountryName", "State", "OpenDate", "CloseDate", "Status", "SquareMeters", "IsOnline"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"StoreKey", Int64.Type}, {"StoreCode", type text}, {"Country", type text}, {"CountryName", type text}, {"State", type text}, {"OpenDate", type date}, {"CloseDate", type date}, {"Status", type text}, {"SquareMeters", type number}, {"IsOnline", type logical}})
+				in
+					Typed
+

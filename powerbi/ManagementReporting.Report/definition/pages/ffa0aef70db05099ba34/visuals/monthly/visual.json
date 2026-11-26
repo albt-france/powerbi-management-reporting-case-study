@@ -1,0 +1,122 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "name": "monthly",
+  "position": {
+    "x": 20,
+    "y": 192,
+    "z": 1007,
+    "height": 488,
+    "width": 760,
+    "tabOrder": 1940
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Date"
+                    }
+                  },
+                  "Property": "MonthShort"
+                }
+              },
+              "queryRef": "Date.MonthShort",
+              "nativeQueryRef": "MonthShort"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Sales USD"
+                }
+              },
+              "queryRef": "_Measures.Sales USD",
+              "nativeQueryRef": "Sales USD",
+              "displayName": "Actual"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Budget B0 USD"
+                }
+              },
+              "queryRef": "_Measures.Budget B0 USD",
+              "nativeQueryRef": "Budget B0 USD",
+              "displayName": "Budget B0"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Budget RF1 USD"
+                }
+              },
+              "queryRef": "_Measures.Budget RF1 USD",
+              "nativeQueryRef": "Budget RF1 USD",
+              "displayName": "RF1"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Actual, budget B0 and re-forecast RF1 by month (USD)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'RF1 equals actuals from January to June'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

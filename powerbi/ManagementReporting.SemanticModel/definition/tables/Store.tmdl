@@ -1,0 +1,92 @@
+table Store
+	lineageTag: 4be14dbb-cf45-5053-98c5-8fb467f0c77f
+
+	column StoreKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 847574a5-f20c-5b58-948d-ba1ed61cdb16
+		sourceColumn: StoreKey
+
+	column StoreCode
+		dataType: string
+		summarizeBy: none
+		lineageTag: fc8c6983-c7fa-5f51-8769-1cc6595bd825
+		sourceColumn: StoreCode
+
+	column Country
+		dataType: string
+		summarizeBy: none
+		lineageTag: 976f4cb0-e986-5bef-b387-c71b851edfda
+		sourceColumn: Country
+
+	column CountryName
+		dataType: string
+		summarizeBy: none
+		lineageTag: ad3a662b-faf8-5632-bcbc-7687f8f03585
+		sourceColumn: CountryName
+
+	column State
+		dataType: string
+		summarizeBy: none
+		lineageTag: 655be3fe-dd6e-5873-aa8a-4e0af484c141
+		sourceColumn: State
+
+	column OpenDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 4c2b99a1-1316-5c6a-9e05-918a0e877f1d
+		sourceColumn: OpenDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CloseDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 54f6dec4-b66d-5825-9a54-5032407df61e
+		sourceColumn: CloseDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Status
+		dataType: string
+		summarizeBy: none
+		lineageTag: 93ad5fa9-00fd-5d58-9bf1-036c7a9cdc47
+		sourceColumn: Status
+
+	column SquareMeters
+		dataType: double
+		formatString: #,0
+		summarizeBy: none
+		lineageTag: 995d5dd5-26bb-53a1-9c93-d5f8cd1b5b23
+		sourceColumn: SquareMeters
+
+	column IsOnline
+		dataType: boolean
+		summarizeBy: none
+		lineageTag: ca2c0eaf-75a9-5eb9-a310-3da3f91b94ec
+		sourceColumn: IsOnline
+
+	column IsComparable = Store[IsOnline] = FALSE && Store[OpenDate] <= DATE ( 2024, 1, 1 ) && ( ISBLANK ( Store[CloseDate] ) || Store[CloseDate] > DATE ( 2025, 12, 31 ) )
+		dataType: boolean
+		summarizeBy: none
+		lineageTag: f39f8806-f364-52d8-aaec-b06c24c650ea
+
+	column 'Scope Note' = IF ( Store[IsOnline], "Online channel, reported apart", IF ( NOT ISBLANK ( Store[CloseDate] ) && Store[CloseDate] >= DATE ( 2024, 1, 1 ), "Closed on " & FORMAT ( Store[CloseDate], "d mmm yyyy" ) & " (planned): excluded from the comparable scope", IF ( Store[IsComparable], "Comparable", "Not comparable (opened or closed outside the period)" ) ) )
+		dataType: string
+		summarizeBy: none
+		lineageTag: 20d0500f-f654-51bd-b85a-fa088cf498ae
+
+
+	partition Store = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\Store.parquet")),
+					Kept = Table.SelectColumns(Source, {"StoreKey", "StoreCode", "Country", "CountryName", "State", "OpenDate", "CloseDate", "Status", "SquareMeters", "IsOnline"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"StoreKey", Int64.Type}, {"StoreCode", type text}, {"Country", type text}, {"CountryName", type text}, {"State", type text}, {"OpenDate", type date}, {"CloseDate", type date}, {"Status", type text}, {"SquareMeters", type number}, {"IsOnline", type logical}})
+				in
+					Typed
+

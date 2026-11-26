@@ -1,0 +1,15 @@
+relationship ae7f108e-28a3-5ef3-b755-2fd0f93c6747
+	fromColumn: Sales.OrderDate
+	toColumn: Date.Date
+
+relationship 629452f1-b51a-581d-b893-b9fb67ee14cf
+	fromColumn: Sales.StoreKey
+	toColumn: Store.StoreKey
+
+relationship 70d35464-57fb-5ecd-9964-495fa37d6a01
+	fromColumn: Sales.ProductKey
+	toColumn: Product.ProductKey
+
+relationship 42f8057e-c45f-5fdd-a3dc-53598dbb3ac9
+	fromColumn: Sales.CustomerKey
+	toColumn: Customer.CustomerKey

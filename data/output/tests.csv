@@ -1,0 +1,19 @@
+test,passed,detail
+"K01 sales business key (OrderKey, LineNumber) unique after dedup",true,1250963 lines
+K02 store key unique,true,74 stores
+K03 product key unique,true,2517 products
+K04 customer key unique in the v2 dimension,true,104990 customers
+Q01 customer tables hold only whitelisted columns (no personal data),true,18 columns checked
+Q02 2025 sales by country add up to the total,true,tolerance 0.01 USD
+Q03 ECB rates complete (120 months x 4 currencies),true,480 rows
+Q04 every reference value is defined,true,84 values
+Q05 working days 2025 between 245 and 262 in every country,true,250-256
+E1 v1 November YoY (partial vs full month) understated by >20 pts; other months identical,true,Nov v1 -41.1 % vs v2 2.1 %
+"E2 1,240 duplicated lines found, all in October 2025, and removed",true,1240 lines
+E3 FX rule change measured for every month x country of 2025 (12 x 9),true,108 cells; total impact -4.55 %
+"E4 Simpson: management GM % up in total, down in every country",true,total 0.27 pts
+"E5 v1 sales per store (73 physical stores, closed included) below the comparable-scope value",true,56 comparable stores of 73
+E6 RF1 built after H1 copies H1 actuals (|var| < 0.5 %) and turns the B0 miss into a beat,true,H1 max |var RF1| 0.11 %
+E7 v1 rows by customer country exceed the total; v2 rows add up,true,v1 excess 4.69 %
+"E8 store S023 drop explained: CloseDate 2025-03-14, no sales after it",true,store 230
+"F1 false signal: S023 flagged by the v1 rule, not escalated by v2",true,"1 v1 alerts, 0 v2 alerts"

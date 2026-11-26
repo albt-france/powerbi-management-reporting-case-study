@@ -1,0 +1,37 @@
+measure,change,old,new
+Average Order Value,added,,"DIVIDE ( [Sales USD], [Orders] )"
+Budget B0 USD,added,,"CALCULATE ( SUM ( Budget[BudgetUSD] ), Budget[Version] = ""B0"", TREATAS ( VALUES ( Store[Country] ), Budget[Country] ), TREATAS ( VALUES ( Product[Category] ), Budget[Category] ), TREATAS ( VALUES ( 'Date'[MonthStart] ), Budget[MonthStart] ) )"
+Budget RF1 USD,added,,"CALCULATE ( SUM ( Budget[BudgetUSD] ), Budget[Version] = ""RF1"", TREATAS ( VALUES ( Store[Country] ), Budget[Country] ), TREATAS ( VALUES ( Product[Category] ), Budget[Category] ), TREATAS ( VALUES ( 'Date'[MonthStart] ), Budget[MonthStart] ) )"
+Budget Var %,removed,"DIVIDE ( SUM ( Sales[SalesUSD] ) - CALCULATE ( SUM ( Budget[BudgetUSD] ), Budget[Version] = ""RF1"" ), CALCULATE ( SUM ( Budget[BudgetUSD] ), Budget[Version] = ""RF1"" ) )",
+Checks Passed,added,,"CALCULATE ( COUNTROWS ( Checks ), Checks[passed] = TRUE )"
+Checks Total,added,,COUNTROWS ( Checks )
+Comparable Sales,added,,"CALCULATE ( [Sales USD], Store[IsComparable] = TRUE )"
+Comparable Sales PY,added,,"CALCULATE ( [Comparable Sales], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[DateWithSales] = TRUE ) )"
+Comparable Stores,added,,"CALCULATE ( COUNTROWS ( Store ), Store[IsComparable] = TRUE )"
+Cost USD,added,,SUM ( Sales[CostUSD] )
+Eurostat Index,added,,AVERAGE ( Benchmark[Index2021] )
+FX Rule Impact %,added,,"DIVIDE ( [Sales EUR (ECB)] - [Sales EUR (Contoso rates)], [Sales EUR (Contoso rates)] )"
+Freight & Duty USD,added,,SUM ( Sales[FreightDutyUSD] )
+Gross Margin %,added,,"DIVIDE ( [Gross Margin USD], [Sales USD] )"
+Gross Margin USD,added,,[Sales USD] - [Cost USD]
+LFL Growth %,added,,"DIVIDE ( [Comparable Sales] - [Comparable Sales PY], [Comparable Sales PY] )"
+Mgmt Gross Margin %,added,,"DIVIDE ( [Sales USD] - [Cost USD] - [Freight & Duty USD], [Sales USD] )"
+Mgmt Gross Margin % PY,added,,"CALCULATE ( [Mgmt Gross Margin %], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[DateWithSales] = TRUE ) )"
+Orders,added,,DISTINCTCOUNT ( Sales[OrderKey] )
+Sales EUR,removed,"SUMX ( Sales, Sales[SalesUSD] * LOOKUPVALUE ( FxContoso[UsdToEur], FxContoso[Date], Sales[OrderDate] ) )",
+Sales EUR (Contoso rates),added,,"SUMX ( VALUES ( 'Date'[Date] ), [Sales USD] * LOOKUPVALUE ( FxContoso[UsdToEur], FxContoso[Date], 'Date'[Date] ) )"
+Sales EUR (ECB),added,,"SUMX ( VALUES ( 'Date'[MonthStart] ), DIVIDE ( [Sales USD], LOOKUPVALUE ( FxEcb[PerEUR], FxEcb[MonthStart], 'Date'[MonthStart], FxEcb[Currency], ""USD"" ) ) )"
+Sales EUR (old),removed,SUM ( Sales[SalesUSD] ) * 0.915,
+Sales PY,added,,"CALCULATE ( [Sales USD], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[DateWithSales] = TRUE ) )"
+Sales PY YTD,added,,"CALCULATE ( [Sales YTD], CALCULATETABLE ( DATEADD ( 'Date'[Date], -1, YEAR ), 'Date'[DateWithSales] = TRUE ) )"
+Sales USD,added,,SUM ( Sales[SalesUSD] )
+Sales YTD,added,,"CALCULATE ( [Sales USD], DATESYTD ( 'Date'[Date] ) )"
+Sales YoY %,added,,"DIVIDE ( [Sales USD] - [Sales PY], [Sales PY] )"
+Sales per Comparable Store,added,,"DIVIDE ( [Comparable Sales], [Comparable Stores] )"
+Sales per Store,removed,"DIVIDE ( SUM ( Sales[SalesUSD] ), CALCULATE ( COUNTROWS ( Store ), Store[IsOnline] = FALSE ) )",
+Sales per Working Day,added,,"IF ( HASONEVALUE ( Store[Country] ), DIVIDE ( CALCULATE ( [Sales USD], Store[IsOnline] = FALSE ), [Working Days] ) )"
+Store Alert,modified,"IF ( DIVIDE ( CALCULATE ( SUM ( Sales[SalesUSD] ), Calendar[Date] >= DATE ( 2025, 10, 1 ) ), CALCULATE ( SUM ( Sales[SalesUSD] ), Calendar[Date] >= DATE ( 2024, 10, 1 ), Calendar[Date] <= DATE ( 2024, 12, 31 ) ) ) < 0.5, ""ALERT"" )","IF ( SELECTEDVALUE ( Store[IsComparable] ) = TRUE && [Sales YoY %] < -0.5, ""Check"" )"
+Var vs B0 %,added,,"DIVIDE ( [Sales USD] - [Budget B0 USD], [Budget B0 USD] )"
+Var vs RF1 %,added,,"DIVIDE ( [Sales USD] - [Budget RF1 USD], [Budget RF1 USD] )"
+Working Days,added,,"CALCULATE ( SUM ( WorkingDays[WorkingDays] ), TREATAS ( VALUES ( Store[Country] ), WorkingDays[Country] ), TREATAS ( VALUES ( 'Date'[MonthStart] ), WorkingDays[MonthStart] ) )"
+YoY %,removed,"VAR cur = SUM ( Sales[SalesUSD] ) VAR py = CALCULATE ( SUM ( Sales[SalesUSD] ), PARALLELPERIOD ( Calendar[Date], -12, MONTH ) ) RETURN DIVIDE ( cur - py, py )",

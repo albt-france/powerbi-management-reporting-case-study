@@ -1,0 +1,18 @@
+relationship 1533d2a9-e54b-5da9-baf5-18bdeaee82bc
+	fromColumn: Sales.OrderDate
+	toColumn: Calendar.Date
+
+relationship 0a81e106-57fe-5bdc-bfc4-115fa2290add
+	fromColumn: Sales.StoreKey
+	toColumn: Store.StoreKey
+
+relationship d5f8fdb0-9a32-5e12-bc69-bb337a6a8bbd
+	fromColumn: Sales.ProductKey
+	toColumn: Product.ProductKey
+
+relationship 5f0f6cd6-f1f3-5569-8fe2-6a4a33b2bcba
+	crossFilteringBehavior: bothDirections
+	fromCardinality: many
+	toCardinality: many
+	fromColumn: Sales.CustomerKey
+	toColumn: Customer.CustomerKey

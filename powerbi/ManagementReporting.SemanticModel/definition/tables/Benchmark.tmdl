@@ -1,0 +1,36 @@
+table Benchmark
+	lineageTag: db027974-3b50-553d-b8de-4dee57e67888
+
+	column Geo
+		dataType: string
+		summarizeBy: none
+		lineageTag: 0e26bdb6-db2f-536d-bd19-5eedb1ddac98
+		sourceColumn: Geo
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 5036db0c-6cb3-56ac-84fa-f59a4e3d1647
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Index2021
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		lineageTag: 35a62971-b751-5d02-b56d-36fcb00146a8
+		sourceColumn: Index2021
+
+
+	partition Benchmark = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\Benchmark.parquet")),
+					Kept = Table.SelectColumns(Source, {"Geo", "MonthStart", "Index2021"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"Geo", type text}, {"MonthStart", type date}, {"Index2021", type number}})
+				in
+					Typed
+

@@ -1,0 +1,73 @@
+table Customer
+	lineageTag: 4b11767f-429d-5c6b-b081-22c487a17a70
+
+	column CustomerKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 9ff117ed-d345-5187-89f1-4108cffe51cb
+		sourceColumn: CustomerKey
+
+	column GeoAreaKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		lineageTag: 81163e10-8ace-52d6-a291-86a3351c3bb7
+		sourceColumn: GeoAreaKey
+
+	column Continent
+		dataType: string
+		summarizeBy: none
+		lineageTag: b07bce6a-c74b-5b3b-bfc8-c00f456aeac2
+		sourceColumn: Continent
+
+	column Country
+		dataType: string
+		summarizeBy: none
+		lineageTag: 170f4f95-06f8-5532-93a1-00d3641f6ef1
+		sourceColumn: Country
+
+	column CountryFull
+		dataType: string
+		summarizeBy: none
+		lineageTag: 0979cd3c-2123-50d6-a023-acd5e39f20bc
+		sourceColumn: CountryFull
+
+	column State
+		dataType: string
+		summarizeBy: none
+		lineageTag: 9e05eccb-2ddc-50f5-bf9c-648374f749d9
+		sourceColumn: State
+
+	column Gender
+		dataType: string
+		summarizeBy: none
+		lineageTag: 7fe70ebe-b66f-5a75-a4ba-11a849b90cee
+		sourceColumn: Gender
+
+	column AgeBand
+		dataType: string
+		summarizeBy: none
+		lineageTag: e1dc397d-f144-5421-828f-72fbd0783c83
+		sourceColumn: AgeBand
+
+	column VersionDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 982629a0-390f-5783-aaa3-fc8c70a4846b
+		sourceColumn: VersionDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+
+	partition Customer = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\CustomerLegacy.parquet")),
+					Kept = Table.SelectColumns(Source, {"CustomerKey", "GeoAreaKey", "Continent", "Country", "CountryFull", "State", "Gender", "AgeBand", "VersionDate"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"CustomerKey", Int64.Type}, {"GeoAreaKey", Int64.Type}, {"Continent", type text}, {"Country", type text}, {"CountryFull", type text}, {"State", type text}, {"Gender", type text}, {"AgeBand", type text}, {"VersionDate", type date}})
+				in
+					Typed
+

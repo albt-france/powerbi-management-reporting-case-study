@@ -1,0 +1,37 @@
+table FxEcb
+	lineageTag: cd1f9b91-1baf-5cd9-9690-6cdeee5ad053
+	isHidden
+
+	column MonthStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		lineageTag: 65deeb8c-d63e-5738-9aa8-3daee97b8cfe
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Currency
+		dataType: string
+		summarizeBy: none
+		lineageTag: cf8aeab7-6b19-59a4-8a12-193211325df6
+		sourceColumn: Currency
+
+	column PerEUR
+		dataType: double
+		formatString: 0.0000
+		summarizeBy: none
+		lineageTag: 1e6faac0-faa7-5939-a983-de2cf2458cbd
+		sourceColumn: PerEUR
+
+
+	partition FxEcb = m
+		mode: import
+		source =
+				let
+					Source = Parquet.Document(File.Contents(DataFolder & "model\FxEcb.parquet")),
+					Kept = Table.SelectColumns(Source, {"MonthStart", "Currency", "PerEUR"}),
+					Typed = Table.TransformColumnTypes(Kept, {{"MonthStart", type date}, {"Currency", type text}, {"PerEUR", type number}})
+				in
+					Typed
+
